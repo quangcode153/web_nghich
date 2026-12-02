@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOSS &amp; NHÀ — Chăm Sóc Thú Cưng &amp; Sống Cùng Chó Mèo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="lumina-nav">
+    <a href="#top" class="brand-lock">
+      <span class="brand-chip" aria-hidden="true">BN</span>
+      <span>BOSS &amp; NHÀ</span>
+    </a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#synth">Âm Thanh Thư Giãn</a>
+      <a href="#channels">Dịch Vụ Tắm Tỉa</a>
+      <a href="#flow">Quy Trình</a>
+      <a href="#gear">Lịch Chăm Sóc</a>
+    </nav>
+    <a href="#channels" class="push-btn push-sm">Đặt Tắm Thử</a>
+  </header>
+
+  <main id="top">
+    <!-- Sunny Yellow Hero with Radial Dot Pattern -->
+    <section id="synth" class="yellow-hero">
+      <div class="hero-inner">
+        <div class="hero-copy reveal-up">
+          <span class="pill-badge">MỚI · BỘ PHÁT ÂM THANH TRẤN AN THÚ CƯNG</span>
+          <h1>NUÔI CHÓ MÈO <span class="stroke-word">ÊM ÁI</span> TRONG PHỐ.</h1>
+          <p>
+            Trạm chăm sóc thú cưng đầu ngõ với dịch vụ tắm gội thảo mộc, cắt móng nhẹ nhàng 1 kèm 1, kèm bộ phát tần số êm giúp mèo và cún bình tĩnh khi trời mưa sấm.
+          </p>
+          <div class="pad-bank" role="group" aria-label="Phát âm thanh thư giãn cho thú cưng">
+            <button type="button" class="synth-pad" data-freq="136" data-label="136 Hz · Tiếng gừ thư giãn">136 Hz · ÊM DỊU</button>
+            <button type="button" class="synth-pad" data-freq="174" data-label="174 Hz · Giảm căng thẳng">174 Hz · NGỦ SÂU</button>
+            <button type="button" class="synth-pad" data-freq="220" data-label="220 Hz · Che tiếng sấm">220 Hz · CHỐNG ỒN</button>
+            <button type="button" class="synth-pad" data-freq="285" data-label="285 Hz · Sau khi tắm">285 Hz · THƯ THÁI</button>
+          </div>
+        </div>
+
+        <!-- Styled Window Frame Player -->
+        <div class="mockup-frame reveal-up">
+          <div class="frame-topbar">
+            <div class="win-dots" aria-hidden="true">
+              <span class="dot-r"></span>
+              <span class="dot-y"></span>
+              <span class="dot-g"></span>
+            </div>
+            <span id="active-freq" class="frame-status">ĐANG CHỜ BẬT ÂM</span>
+          </div>
+          <div class="frame-body">
+            <img src="../images/hero.jpg" alt="Mèo nằm thư giãn trong nhà" id="pet-photo" class="pet-photo" />
+            <div class="scope-controls">
+              <label>
+                <span>Kiểu âm:</span>
+                <select id="wave-type">
+                  <option value="sine">Sine (Êm nhất cho mèo)</option>
+                  <option value="triangle">Triangle (Ấm dịu)</option>
+                </select>
+              </label>
+              <button type="button" id="stop-audio" class="push-btn push-xs">Tắt âm thanh</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charcoal Social Marquee Bar -->
+    <div class="charcoal-marquee" aria-hidden="true">
+      <div class="marquee-seq">
+        <span>TẮM YẾN MẠCH · SẤY GIẢM ỒN 55 DB · PHÒNG RIÊNG 1 KÈM 1 · KHÔNG NHỐT LỒNG · CẮT MÓNG NHẸ TAY ·&nbsp;</span>
+        <span>TẮM YẾN MẠCH · SẤY GIẢM ỒN 55 DB · PHÒNG RIÊNG 1 KÈM 1 · KHÔNG NHỐT LỒNG · CẮT MÓNG NHẸ TAY ·&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- White Bento Service Features Grid -->
+    <section id="channels" class="services-section">
+      <div class="section-head reveal-up">
+        <span class="pill-badge badge-sage">DỊCH VỤ TẠI TRẠM ĐẦU NGÕ</span>
+        <h2>Ba gói chăm sóc nhẹ nhàng cho từng tính cách bé</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card reveal-up">
+          <div class="card-media">
+            <img src="../images/pet-3.jpg" alt="Chó được tắm gội sạch sẽ" />
+          </div>
+          <span class="service-chip">GÓI 01 · 220.000₫</span>
+          <h3>Tắm Gội Thảo Mộc &amp; Sấy Êm</h3>
+          <p>Dùng sữa tắm yến mạch dịu nhẹ, máy sấy giảm ồn dưới 55 dB để bé không hoảng sợ.</p>
+        </article>
+
+        <article class="service-card card-highlight reveal-up">
+          <div class="card-media">
+            <img src="../images/pet-1.jpg" alt="Mèo ngồi thư giãn bên cửa sổ" />
+          </div>
+          <span class="service-chip">GÓI 02 · 150.000₫</span>
+          <h3>Cắt Móng, Vệ Sinh Tai &amp; Gỡ Rối</h3>
+          <p>Thực hiện 1 kèm 1 trong phòng riêng yên tĩnh, không nhốt lồng chờ lâu khi bạn bận việc.</p>
+        </article>
+
+        <article class="service-card card-dark reveal-up">
+          <div class="card-media">
+            <img src="../images/pet-2.jpg" alt="Chó vui chơi trong nhà" />
+          </div>
+          <span class="service-chip">GÓI 03 · 180.000₫/NGÀY</span>
+          <h3>Trông Giữ Ban Ngày (Daycare)</h3>
+          <p>Gửi bé trong ngày khi nhà có khách hoặc sửa chữa, có thảm chống trượt và ảnh cập nhật mỗi 2 giờ.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Charcoal 3-Step Flow Section -->
+    <section id="flow" class="how-section">
+      <div class="how-inner">
+        <div class="how-head reveal-up">
+          <span class="pill-badge badge-charcoal">TRẢI NGHIỆM TẠI TRẠM</span>
+          <h2>Ba bước để bé quen mùi và hết sợ khi đi spa</h2>
+        </div>
+        <div class="how-steps">
+          <div class="step-node reveal-up">
+            <span class="node-circle ring-sage">01</span>
+            <h3>Ngửi quen phòng 10 phút</h3>
+            <p>Thả bé tự do làm quen với người chăm và đệm vải trước khi bế lên bàn tắm.</p>
+          </div>
+          <div class="step-node reveal-up">
+            <span class="node-circle ring-yellow">02</span>
+            <h3>Nước ấm &amp; sấy êm dưới 55dB</h3>
+            <p>Mở nhạc tần số thấp 174Hz kết hợp vòi hoa sen hạt mịn không bắn nước vào tai.</p>
+          </div>
+          <div class="step-node reveal-up">
+            <span class="node-circle ring-white">03</span>
+            <h3>Báo tin đón bé qua Zalo</h3>
+            <p>Gửi ảnh gọn gàng và ghi chú tình trạng da, lông hay tai để ba mẹ tiện theo dõi ở nhà.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Corner Sage Checklist Band -->
+    <section id="gear" class="checklist-band">
+      <div class="checklist-inner">
+        <div class="section-head reveal-up">
+          <span class="pill-badge">SỔ TAY CHĂM SÓC TẠI NHÀ</span>
+          <h2>Lịch giữ nếp khỏe mạnh cùng Boss</h2>
+        </div>
+        <div class="asym-grid">
+          <article class="asym-card reveal-up">
+            <span class="freq-tag">MỖI NGÀY</span>
+            <h3>Thói quen ăn ngủ sạch</h3>
+            <ul>
+              <li>Thay nước uống 2 lần sáng &amp; tối</li>
+              <li>Dọn khay cát ngay sau khi bé đi vệ sinh</li>
+              <li>Chơi đùa 15 phút trước bữa tối</li>
+              <li>Lau khóe mắt bằng nước muối sinh lý</li>
+            </ul>
+          </article>
+          <article class="asym-card reveal-up">
+            <span class="freq-tag">MỖI TUẦN</span>
+            <h3>Kiểm tra lông &amp; kẽ chân</h3>
+            <ul>
+              <li>Chải lông rụng 2–3 lần bằng lược mềm</li>
+              <li>Giặt sạch khăn lót chuồng và bát ăn</li>
+              <li>Kiểm tra kẽ chân sau khi đi dạo</li>
+              <li>Cân lại trọng lượng để chỉnh khẩu phần</li>
+            </ul>
+          </article>
+          <article class="asym-card reveal-up">
+            <span class="freq-tag">MỖI THÁNG &amp; QUÝ</span>
+            <h3>Lịch phòng ngừa định kỳ</h3>
+            <ul>
+              <li>Nhỏ gáy phòng ve rận đúng ngày</li>
+              <li>Tẩy giun định kỳ 3 tháng một lần</li>
+              <li>Cắt tỉa lông bàn chân chống trơn</li>
+              <li>Nhắc lịch tiêm phòng hàng năm</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lumina-footer">
+    <div class="footer-row">
+      <div>
+        <strong class="footer-brand">BOSS &amp; NHÀ</strong>
+        <p>108 Võ Thị Sáu, Quận 3 · Mở cửa 08:30 – 20:00 hằng ngày</p>
+      </div>
+      <div class="footer-meta">
+        <span>ĐẶT LỊCH TẮM BÉ: 0909 456 789</span>
+        <span>TRẠM CHĂM SÓC THÚ CƯNG TRONG CĂN HỘ</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LÁ &amp; NẮNG — Tiệm Hoa Tươi &amp; Cây Cảnh Trong Nhà</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="lux-nav">
+    <a href="#vault" class="lux-brand">LÁ &amp; NẮNG</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#vault">CHỌN CÂY</a>
+      <a href="#bloom">CÂY NỞ THEO CUỘN</a>
+      <a href="#flowers">HOA CẮT CÀNH</a>
+      <a href="#provenance">CHĂM SÓC</a>
+    </nav>
+    <a href="#vault" class="lux-cta-pill">ĐẶT CHẬU NGAY</a>
+  </header>
+
+  <main>
+    <!-- Hero Stage with Floating Rose Badge & Plant Switcher -->
+    <section id="vault" class="lux-hero">
+      <div class="hero-left reveal-up">
+        <span class="utility-label">TIỆM CÂY &amp; HOA CẮT CÀNH MỖI NGÀY · QUẬN 3</span>
+        <h1 id="watch-title">Trầu Bà Lá Xẻ<br /><em>chậu đất nung</em></h1>
+        <p class="hero-desc" id="watch-desc">
+          Ưa nắng nhẹ buổi sáng, lá xanh bóng giúp góc phòng khách mát mắt và dễ sống trong điều kiện căn hộ.
+        </p>
+
+        <div class="dial-selectors" role="group" aria-label="Chọn loại cây trong nhà">
+          <button type="button" class="ref-btn is-active" data-ref="monstera">01 · TRẦU BÀ NAM MỸ</button>
+          <button type="button" class="ref-btn" data-ref="luoi-ho">02 · LƯỠI HỔ VẰN</button>
+          <button type="button" class="ref-btn" data-ref="hanh-phuc">03 · CÂY HẠNH PHÚC</button>
+        </div>
+
+        <dl class="caliber-specs">
+          <div>
+            <dt>ÁNH SÁNG PHÙ HỢP</dt>
+            <dd id="spec-caliber">Nắng gián tiếp cạnh cửa sổ</dd>
+          </div>
+          <div>
+            <dt>TẦN SUẤT TƯỚI</dt>
+            <dd id="spec-vph">2 lần / tuần</dd>
+          </div>
+          <div>
+            <dt>AN TOÀN THÚ CƯNG</dt>
+            <dd id="spec-reserve">Đặt cao nếu nhà có mèo</dd>
+          </div>
+          <div>
+            <dt>GIÁ TRỌN CHẬU</dt>
+            <dd id="spec-price">420.000₫</dd>
+          </div>
+        </dl>
+
+        <div class="dossier-actions">
+          <button type="button" id="inspect-btn" class="underline-cta">ĐẶT GIAO CÂY KÈM ĐẤT TRỘN SẴN →</button>
+          <p class="salon-note" id="inspect-note">Tặng kèm bình xịt sương và bảng hướng dẫn chăm sóc 30 ngày đầu.</p>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-up">
+        <div class="rose-float-badge" aria-hidden="true">
+          <em>01</em>
+          <span>TUYỂN CHỌN MỖI SÁNG</span>
+        </div>
+        <div class="hero-card-frame">
+          <img src="../images/plant-1.jpg" alt="Cây xanh trồng chậu trong nhà" id="plant-photo" class="plant-photo" />
+          <div class="photo-tag" id="pot-tag">CỬA SỔ ĐÔNG</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Driven Plant Growth & Bloom Section -->
+    <section id="bloom" class="bloom-section">
+      <div class="bloom-grid">
+        <div class="bloom-stages">
+          <span class="utility-label">MINH HỌA SINH TRƯỞNG THEO CUỘN TRANG</span>
+          <h2>Cây lớn lên theo từng nhịp vuốt trang</h2>
+          <p class="bloom-intro">Vuốt xuống để theo dõi quá trình từ lúc ươm mầm đến khi bung lá và nở hoa trọn vẹn.</p>
+
+          <div class="stage-list">
+            <div class="stage-item is-active" data-stage="0">
+              <span>0% – 25% · GIAI ĐOẠN 01</span>
+              <h3>Bén rễ trong đất ẩm</h3>
+              <p>Mầm cây hút nước nhẹ từ lớp đất trộn xơ dừa và đá perlite thoáng khí.</p>
+            </div>
+            <div class="stage-item" data-stage="1">
+              <span>25% – 55% · GIAI ĐOẠN 02</span>
+              <h3>Vươn thân &amp; tách lá non</h3>
+              <p>Thân chính vươn thẳng đón ánh nắng buổi sáng, hai cặp lá đầu tiên mở rộng.</p>
+            </div>
+            <div class="stage-item" data-stage="2">
+              <span>55% – 85% · GIAI ĐOẠN 03</span>
+              <h3>Tỏa tán &amp; kết nụ</h3>
+              <p>Tán lá dày lên rõ rệt, giữ độ ẩm tự nhiên quanh chậu và hình thành nụ hoa.</p>
+            </div>
+            <div class="stage-item" data-stage="3">
+              <span>85% – 100% · GIAI ĐOẠN 04</span>
+              <h3>Bung cánh nở rộ</h3>
+              <p>Đóa hoa mở hết cỡ dưới ánh sáng gián tiếp bên khung cửa sổ.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bloom-canvas-col">
+          <div class="bloom-sticky-frame">
+            <div class="bloom-hud">
+              <span>TIẾN TRÌNH SINH TRƯỞNG</span>
+              <strong id="bloom-percent">0% · Đang ươm mầm</strong>
+            </div>
+            <div class="bloom-viewport">
+              <div class="bloom-photo-reveal" id="bloom-photo-reveal">
+                <img src="../images/hero.jpg" alt="Không gian cây xanh nắng sớm" />
+              </div>
+              <svg class="bloom-svg" viewBox="0 0 360 440" role="img" aria-label="Minh họa cây và hoa nở dần khi cuộn trang">
+                <path d="M 135 375 L 225 375 L 212 420 L 148 420 Z" class="pot-outline" />
+                <line x1="126" y1="375" x2="234" y2="375" class="pot-rim" />
+                <path id="bloom-stem" d="M 180 375 Q 174 300 182 230 T 180 120" class="stem-path" />
+                <g class="leaf-group" id="leaf-1" transform="translate(178, 320)">
+                  <path d="M 0 0 Q -42 -12 -52 -42 Q -18 -40 0 0 Z" class="leaf-shape" />
+                </g>
+                <g class="leaf-group" id="leaf-2" transform="translate(181, 290)">
+                  <path d="M 0 0 Q 44 -14 54 -44 Q 18 -40 0 0 Z" class="leaf-shape" />
+                </g>
+                <g class="leaf-group" id="leaf-3" transform="translate(182, 240)">
+                  <path d="M 0 0 Q -52 -16 -64 -52 Q -22 -48 0 0 Z" class="leaf-shape" />
+                </g>
+                <g class="leaf-group" id="leaf-4" transform="translate(180, 205)">
+                  <path d="M 0 0 Q 52 -18 62 -52 Q 20 -46 0 0 Z" class="leaf-shape" />
+                </g>
+                <g class="leaf-group" id="leaf-5" transform="translate(180, 165)">
+                  <path d="M 0 0 Q -38 -14 -44 -42 Q -14 -36 0 0 Z" class="leaf-shape" />
+                </g>
+                <g class="leaf-group" id="leaf-6" transform="translate(180, 165)">
+                  <path d="M 0 0 Q 38 -14 44 -42 Q 14 -36 0 0 Z" class="leaf-shape" />
+                </g>
+                <g id="flower-head" transform="translate(180, 118)">
+                  <g class="petal" data-angle="-65"><path d="M 0 0 C -18 -30 -14 -68 0 -82 C 14 -68 18 -30 0 0 Z" class="petal-shape" /></g>
+                  <g class="petal" data-angle="65"><path d="M 0 0 C -18 -30 -14 -68 0 -82 C 14 -68 18 -30 0 0 Z" class="petal-shape" /></g>
+                  <g class="petal" data-angle="-35"><path d="M 0 0 C -20 -34 -16 -76 0 -90 C 16 -76 20 -34 0 0 Z" class="petal-shape" /></g>
+                  <g class="petal" data-angle="35"><path d="M 0 0 C -20 -34 -16 -76 0 -90 C 16 -76 20 -34 0 0 Z" class="petal-shape" /></g>
+                  <g class="petal" data-angle="0"><path d="M 0 0 C -22 -38 -16 -84 0 -98 C 16 -84 22 -38 0 0 Z" class="petal-shape petal-center" /></g>
+                  <circle cx="0" cy="-6" r="10" class="flower-core" id="flower-core" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Staggered 2-Column Editorial Flower Gallery -->
+    <section id="flowers" class="flowers-band">
+      <div class="section-intro reveal-up">
+        <span class="utility-label">BỘ SƯU TẬP SÁNG NAY · ĐÀ LẠT</span>
+        <h2>Hoa cắt cành &amp; chậu đặt bàn</h2>
+        <p>Di chuột lên từng ảnh để xem sắc hoa nguyên bản giữa khung nền đơn sắc.</p>
+      </div>
+
+      <div class="staggered-grid">
+        <article class="stagger-item reveal-up">
+          <div class="stagger-photo">
+            <img src="../images/flower-1.jpg" alt="Bình hoa hướng dương vàng rực" />
+            <span class="hover-circle">XEM MẪU</span>
+          </div>
+          <span class="item-cat">ĐÀ LẠT · TƯƠI 7 NGÀY</span>
+          <h3>Bó Hướng Dương Nắng Sớm</h3>
+          <p class="item-tags">NĂM CÀNH LỚN · LÁ KHUYNH DIỆP · 185.000₫</p>
+        </article>
+
+        <article class="stagger-item stagger-offset reveal-up">
+          <div class="stagger-photo">
+            <img src="../images/flower-2.jpg" alt="Bó hoa hồng vườn thơm dịu" />
+            <span class="hover-circle">XEM MẪU</span>
+          </div>
+          <span class="item-cat">HƯƠNG THƠM NHẸ · 5–6 NGÀY</span>
+          <h3>Hồng Vườn Phấn Nhạt</h3>
+          <p class="item-tags">CÁNH DÀY TỰ NHIÊN · KHÔNG ƯỚP LẠNH · 240.000₫</p>
+        </article>
+
+        <article class="stagger-item reveal-up">
+          <div class="stagger-photo">
+            <img src="../images/flower-3.jpg" alt="Oải hương khô thơm dịu" />
+            <span class="hover-circle">XEM MẪU</span>
+          </div>
+          <span class="item-cat">HOA KHÔ · BỀN 6 THÁNG</span>
+          <h3>Oải Hương Phơi Tự Nhiên</h3>
+          <p class="item-tags">KHÔNG CẦN TƯỚI · HƯƠNG THẢO MỘC · 210.000₫</p>
+        </article>
+
+        <article class="stagger-item stagger-offset reveal-up">
+          <div class="stagger-photo">
+            <img src="../images/plant-2.jpg" alt="Cây lưỡi hổ vằn vàng dễ sống" />
+            <span class="hover-circle">XEM MẪU</span>
+          </div>
+          <span class="item-cat">CHẬU ĐỂ BÀN · CHỊU MÁY LẠNH</span>
+          <h3>Lưỡi Hổ Vằn Vàng</h3>
+          <p class="item-tags">10 NGÀY TƯỚI MỘT LẦN · CHẬU SỨ NHÁM · 260.000₫</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services / 4 Care Habits with Dusty Rose Hover -->
+    <section id="provenance" class="care-section">
+      <div class="care-inner">
+        <div class="section-intro reveal-up">
+          <span class="utility-label">CẨM NANG CUỐI TUẦN</span>
+          <h2>Bốn bước giữ cây xanh quanh năm</h2>
+        </div>
+        <div class="care-grid">
+          <article class="care-card reveal-up">
+            <span class="care-num">01</span>
+            <h3>KIỂM TRA ĐỘ ẨM</h3>
+            <p>Ấn nhẹ xuống lớp đất sâu 3cm, chỉ tưới khi thấy đất khô ráo hoàn toàn để tránh úng rễ.</p>
+          </article>
+          <article class="care-card reveal-up">
+            <span class="care-num">02</span>
+            <h3>LAU BỤI TRÊN LÁ</h3>
+            <p>Dùng khăn ẩm mềm lau nhẹ hai tuần một lần giúp lá quang hợp khỏe trong phòng kín.</p>
+          </article>
+          <article class="care-card reveal-up">
+            <span class="care-num">03</span>
+            <h3>XOAY CHẬU ĐỀU NẮNG</h3>
+            <p>Xoay chậu 90 độ mỗi Chủ nhật để thân mọc thẳng và tán lá tỏa tròn quanh cửa sổ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lux-footer">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <span class="footer-logo">LÁ &amp; NẮNG</span>
+        <p>Tiệm hoa tươi và cây xanh trong nhà tại 64 Phạm Ngọc Thạch, Quận 3. Nhận thay đất và cắt tỉa miễn phí sáng Chủ nhật hằng tuần.</p>
+      </div>
+      <div class="footer-links-col">
+        <div>
+          <h4>DANH MỤC</h4>
+          <a href="#vault">CHỌN CÂY</a>
+          <a href="#bloom">CÂY NỞ THEO CUỘN</a>
+          <a href="#flowers">HOA CẮT CÀNH</a>
+        </div>
+        <div>
+          <h4>CHĂM SÓC</h4>
+          <a href="#provenance">BÓN PHÂN &amp; TƯỚI</a>
+          <a href="#provenance">THAY ĐẤT CHỦ NHẬT</a>
+        </div>
+        <div>
+          <h4>ĐỊA CHỈ</h4>
+          <span>64 PHẠM NGỌC THẠCH</span>
+          <span>08:00 – 20:00 HẰNG NGÀY</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>LÁ &amp; NẮNG · TIỆM HOA &amp; CÂY XANH TRONG NHÀ</span>
+      <span>SÀI GÒN · ĐÀ LẠT</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

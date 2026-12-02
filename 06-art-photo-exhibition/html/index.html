@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BẾP NHÀ — Góc Bếp Gia Đình &amp; Công Thức Cơm Nhà</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="diff-cursor" id="diff-cursor" aria-hidden="true"></div>
+
+  <header class="diff-header">
+    <a href="#top" class="diff-logo">bếp nhà.</a>
+    <nav class="diff-nav" aria-label="Điều hướng chính">
+      <a href="#marquee">DẢI MÓN</a>
+      <a href="#spotlight">BẢNG CÔNG THỨC</a>
+      <a href="#dishes">SÁU MÓN QUEN</a>
+    </nav>
+    <a href="#spotlight" class="diff-menu-btn">+ MỞ BẾP</a>
+  </header>
+
+  <main id="top">
+    <!-- Massive Center-Aligned Editorial Hero -->
+    <section class="editorial-hero">
+      <span class="mono-kicker reveal-line">SỔ TAY NẤU ĂN GIA ĐÌNH · 25–35 PHÚT</span>
+      <h1>
+        <span class="reveal-clip"><span class="reveal-line">CƠM NHÀ</span></span>
+        <span class="reveal-clip"><span class="reveal-line delay-1">BA MÓN.</span></span>
+      </h1>
+      <p class="hero-lead reveal-line delay-2">
+        Những món mặn đưa cơm, canh thanh giải nhiệt và rau xào nhanh gọn sau giờ tan làm — nguyên liệu dễ mua ở chợ gần nhà.
+      </p>
+    </section>
+
+    <!-- Infinite Horizontal Marquee with Asymmetrical Border Radii -->
+    <section id="marquee" class="marquee-band" aria-label="Dải ảnh món cơm gia đình">
+      <div class="marquee-track">
+        <a href="#spotlight" class="marquee-card shape-a" data-code="#01">
+          <img src="../images/dish-1.jpg" alt="Thịt kho trứng cút nước dừa" />
+          <div class="marquee-label"><span>#01 · 35 PHÚT</span><strong>Thịt Kho Trứng Cút</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-b" data-code="#02">
+          <img src="../images/dish-2.jpg" alt="Canh chua cá bông lau nóng hổi" />
+          <div class="marquee-label"><span>#02 · 25 PHÚT</span><strong>Canh Chua Cá Bông Lau</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-c" data-code="#03">
+          <img src="../images/dish-3.jpg" alt="Trứng chiên hành lá nước mắm" />
+          <div class="marquee-label"><span>#03 · 10 PHÚT</span><strong>Trứng Chiên Nước Mắm</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-a" data-code="#04">
+          <img src="../images/dish-4.jpg" alt="Đậu hũ nhồi thịt sốt cà chua" />
+          <div class="marquee-label"><span>#04 · 30 PHÚT</span><strong>Đậu Hũ Nhồi Thịt</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-b" data-code="#05">
+          <img src="../images/dish-5.jpg" alt="Canh bí đỏ nấu tôm tươi" />
+          <div class="marquee-label"><span>#05 · 20 PHÚT</span><strong>Canh Bí Đỏ Tôm Tươi</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-c" data-code="#06">
+          <img src="../images/dish-6.jpg" alt="Rau muống xào tỏi đập dập" />
+          <div class="marquee-label"><span>#06 · 12 PHÚT</span><strong>Rau Muống Xào Tỏi</strong></div>
+        </a>
+        <!-- Duplicate set for seamless loop -->
+        <a href="#spotlight" class="marquee-card shape-a" data-code="#01" aria-hidden="true">
+          <img src="../images/dish-1.jpg" alt="" />
+          <div class="marquee-label"><span>#01 · 35 PHÚT</span><strong>Thịt Kho Trứng Cút</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-b" data-code="#02" aria-hidden="true">
+          <img src="../images/dish-2.jpg" alt="" />
+          <div class="marquee-label"><span>#02 · 25 PHÚT</span><strong>Canh Chua Cá Bông Lau</strong></div>
+        </a>
+        <a href="#spotlight" class="marquee-card shape-c" data-code="#03" aria-hidden="true">
+          <img src="../images/dish-3.jpg" alt="" />
+          <div class="marquee-label"><span>#03 · 10 PHÚT</span><strong>Trứng Chiên Nước Mắm</strong></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Live Curatorial Recipe Spotlight + Filters -->
+    <section id="spotlight" class="spotlight-section">
+      <div class="spotlight-grid">
+        <div class="spotlight-controls">
+          <span class="mono-kicker">CHỌN NHÓM MÓN ĂN HÔM NAY</span>
+          <h2>Thực đơn xoay vòng không ngán suốt tuần</h2>
+          <div class="room-filter" role="group" aria-label="Chọn nhóm món ăn">
+            <button type="button" class="room-btn is-active" data-room="all">Toàn bộ (6 món)</button>
+            <button type="button" class="room-btn" data-room="light">Món Mặn Đưa Cơm</button>
+            <button type="button" class="room-btn" data-room="matter">Canh Thanh Giải Nhiệt</button>
+            <button type="button" class="room-btn" data-room="negative">Món Nhanh 15 Phút</button>
+          </div>
+        </div>
+
+        <div class="curatorial-detail" id="curatorial-detail" aria-live="polite">
+          <span class="detail-code" id="detail-code">CÔNG THỨC #01</span>
+          <h3 id="detail-title">Thịt Kho Trứng Cút Nước Dừa</h3>
+          <p id="detail-desc">Nguyên liệu: 400g ba chỉ, 15 trứng cút, nước dừa tươi, nước mắm ngon. Ướp 20 phút rồi kho lửa nhỏ tới khi sánh màu cánh gián.</p>
+          <div class="detail-meta" id="detail-meta">35 phút · 3–4 người · Sơ chế 10 phút</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Balanced Two-Column Monochrome-to-Color Dish Grid -->
+    <section id="dishes" class="project-grid-section">
+      <div class="dishes-grid" id="dishes-grid">
+        <article class="dish-card is-selected" tabindex="0" data-room="light" data-code="#01" data-title="Thịt Kho Trứng Cút Nước Dừa" data-desc="Nguyên liệu: 400g ba chỉ, 15 trứng cút, nước dừa tươi, nước mắm ngon. Ướp 20 phút rồi kho lửa nhỏ tới khi sánh màu cánh gián." data-meta="35 phút · 3–4 người · Sơ chế 10 phút">
+          <div class="dish-frame">
+            <img src="../images/dish-1.jpg" alt="Thịt kho trứng cút nước dừa" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Thịt Kho Trứng Cút Nước Dừa</strong>
+            <div class="dish-submeta">
+              <span>MÓN MẶN</span>
+              <span>35 PHÚT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" tabindex="0" data-room="matter" data-code="#02" data-title="Canh Chua Cá Bông Lau" data-desc="Nguyên liệu: 2 khứa cá bông lau, me chín, bạc hà, đậu bắp, cà chua, ngò ôm. Đun sôi nước me trước khi thả cá để thịt cá săn không tanh." data-meta="25 phút · 4 người · Món canh giải nhiệt">
+          <div class="dish-frame">
+            <img src="../images/dish-2.jpg" alt="Canh chua cá bông lau nóng hổi" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Canh Chua Cá Bông Lau</strong>
+            <div class="dish-submeta">
+              <span>CANH THANH</span>
+              <span>25 PHÚT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" tabindex="0" data-room="negative" data-code="#03" data-title="Trứng Chiên Hành Lá Nước Mắm" data-desc="Nguyên liệu: 4 trứng gà ta, hành lá xắt nhỏ, 1 muỗng nước lọc cho tơi xốp. Chiên lửa vừa rồi rưới nhẹ nước mắm tỏi ớt khi còn nóng." data-meta="10 phút · 2 người · Nhanh gọn buổi tối">
+          <div class="dish-frame">
+            <img src="../images/dish-3.jpg" alt="Trứng chiên vàng ruộm trên đĩa" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Trứng Chiên Hành Lá Nước Mắm</strong>
+            <div class="dish-submeta">
+              <span>MÓN NHANH</span>
+              <span>10 PHÚT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" tabindex="0" data-room="light" data-code="#04" data-title="Đậu Hũ Nhồi Thịt Sốt Cà" data-desc="Nguyên liệu: 4 miếng đậu hũ trắng, 200g thịt băm, mộc nhĩ, 3 quả cà chua chín. Chiên sơ vỏ đậu rồi rim cùng sốt cà chua hành tây." data-meta="30 phút · 3 người · Trẻ nhỏ rất thích">
+          <div class="dish-frame">
+            <img src="../images/dish-4.jpg" alt="Đậu hũ nhồi thịt sốt cà chua" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Đậu Hũ Nhồi Thịt Sốt Cà</strong>
+            <div class="dish-submeta">
+              <span>MÓN MẶN</span>
+              <span>30 PHÚT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" tabindex="0" data-room="matter" data-code="#05" data-title="Canh Bí Đỏ Nấu Tôm Tươi" data-desc="Nguyên liệu: 300g bí đỏ hồ lô, 150g tôm đất bóc vỏ giã dập, hành ngò. Bí chín bùi tự nhiên, dễ tiêu hóa cho bữa cơm tối muộn." data-meta="20 phút · 3–4 người · Ngọt tự nhiên">
+          <div class="dish-frame">
+            <img src="../images/dish-5.jpg" alt="Canh bí đỏ sánh mịn" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Canh Bí Đỏ Nấu Tôm Tươi</strong>
+            <div class="dish-submeta">
+              <span>CANH THANH</span>
+              <span>20 PHÚT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" tabindex="0" data-room="negative" data-code="#06" data-title="Rau Muống Xào Tỏi Đập Dập" data-desc="Nguyên liệu: 1 bó rau muống non, 1 củ tỏi Lý Sơn đập dập. Chần nhanh qua nước sôi pha chút muối rồi đảo lửa lớn trong 90 giây." data-meta="12 phút · 2–3 người · Xanh giòn">
+          <div class="dish-frame">
+            <img src="../images/dish-6.jpg" alt="Rau muống xào tỏi xanh mướt" />
+            <span class="dish-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="dish-meta-row">
+            <strong>Rau Muống Xào Tỏi Đập Dập</strong>
+            <div class="dish-submeta">
+              <span>MÓN NHANH</span>
+              <span>12 PHÚT</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dark-footer">
+    <div class="footer-grid">
+      <div class="footer-bio">
+        <span class="footer-mark">bếp nhà.</span>
+        <p>Bộ sưu tập những món cơm gia đình nấu nhanh gọn trong 25–35 phút, giữ hương vị quen thuộc mà không bày biện cầu kỳ.</p>
+      </div>
+      <div class="footer-col">
+        <h4>NHÓM MÓN</h4>
+        <a href="#dishes">MÓN MẶN ĐƯA CƠM</a>
+        <a href="#dishes">CANH THANH GIẢI NHIỆT</a>
+        <a href="#dishes">XÀO NHANH 15 PHÚT</a>
+      </div>
+      <div class="footer-col">
+        <h4>CHUẨN BỊ BẾP</h4>
+        <span>NƯỚC MẮM NGON 40 ĐỘ ĐẠM</span>
+        <span>HÀNH TÍM &amp; TỎI LÝ SƠN</span>
+        <span>TRỨNG GÀ TA &amp; ĐẬU HŨ SỚM</span>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>BẾP NHÀ · CƠM NHÀ 3 MÓN MỖI TỐI</span>
+      <span>CÔNG THỨC THỰC TẾ DÀNH CHO BẾP GIA ĐÌNH</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

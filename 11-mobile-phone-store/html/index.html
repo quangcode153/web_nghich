@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KÍNH &amp; TITAN — Cửa Hàng Điện Thoại Flagship &amp; Phụ Kiện</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="poster-nav">
+    <a href="#top" class="poster-brand">KÍNH &amp; TITAN</a>
+    <nav aria-label="Điều hướng">
+      <a href="#configurator">CẤU HÌNH MÁY</a>
+      <a href="#accessories">PHỤ KIỆN</a>
+      <a href="#compare">SO SÁNH DÒNG</a>
+      <a href="#care">THU CŨ</a>
+    </nav>
+    <a href="#configurator" class="nav-bag">GIỮ MÁY · 2 GIỜ</a>
+  </header>
+
+  <main id="top">
+    <!-- Full-Viewport Brutalist Poster Hero with Multiply Blobs -->
+    <section class="poster-hero">
+      <div class="poster-blob blob-red" aria-hidden="true"></div>
+      <div class="poster-blob blob-amber" aria-hidden="true"></div>
+
+      <div class="hero-stack">
+        <span class="hero-eyebrow reveal-slide">FLAGSHIP 2026 · QUẬN 3 · GIAO NHANH 2 GIỜ</span>
+        <h1 class="poster-h1 reveal-slide">
+          <span class="line-one">TITAN</span>
+          <span class="line-two">NGUYÊN KHỐI.</span>
+        </h1>
+        <div class="hero-foot reveal-slide">
+          <p>
+            Khung viền Titan cấp độ 5 phay xước, màn hình LTPO 120Hz độ sáng 2.800 nits và cụm ba ống kính tiêu cự rời cho nhu cầu chụp đêm.
+          </p>
+          <div class="hero-ctas">
+            <a href="#configurator" class="slide-fill-btn"><span>CHỌN CẤU HÌNH MÁY</span></a>
+            <a href="#accessories" class="red-link">XEM PHỤ KIỆN HẰNG NGÀY →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Borderless Interactive Flagship Configurator -->
+    <section id="configurator" class="config-stage">
+      <div class="device-showcase reveal-slide">
+        <img src="../images/phone-1.jpg" alt="Điện thoại flagship trên bàn" id="device-photo" class="device-photo" />
+        <div class="finish-label" id="finish-label">Màu đang chọn: Titan Tự Nhiên</div>
+      </div>
+
+      <div class="config-panel reveal-slide">
+        <span class="section-code">MÃ MÁY · APEX 17 PRO MAX</span>
+        <h2>APEX 17 PRO MAX</h2>
+        <p class="config-lead">
+          Phối màu hoàn thiện kim loại mờ, bộ nhớ chuẩn tốc độ cao và chương trình thu cũ đổi mới định giá trong 10 phút.
+        </p>
+
+        <div class="option-group">
+          <span class="option-title">1. CHỌN LỚP HOÀN THIỆN VỎ</span>
+          <div class="finish-buttons" role="group" aria-label="Chọn màu vỏ máy">
+            <button type="button" class="finish-btn is-active" data-finish="titanium" data-label="Titan Tự Nhiên">Titan Tự Nhiên</button>
+            <button type="button" class="finish-btn" data-finish="obsidian" data-label="Đen Anot">Đen Anot</button>
+            <button type="button" class="finish-btn" data-finish="cobalt" data-label="Xanh Coban">Xanh Coban</button>
+            <button type="button" class="finish-btn" data-finish="desert" data-label="Đồng Sa Mạc">Đồng Sa Mạc</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <span class="option-title">2. CHỌN DUNG LƯỢNG LƯU TRỮ</span>
+          <div class="storage-buttons" role="group" aria-label="Chọn dung lượng">
+            <button type="button" class="storage-btn is-active" data-storage="256GB" data-price="32990000">256 GB</button>
+            <button type="button" class="storage-btn" data-storage="512GB" data-price="38990000">512 GB</button>
+            <button type="button" class="storage-btn" data-storage="1TB" data-price="44990000">1 TB</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label class="tradein-toggle">
+            <input type="checkbox" id="tradein-check" />
+            <span>Áp dụng thu cũ đổi mới (trừ trực tiếp 8.500.000₫)</span>
+          </label>
+        </div>
+
+        <div class="price-checkout" aria-live="polite">
+          <div>
+            <span class="total-label" id="config-summary">Apex 17 Pro Max · Titan Tự Nhiên · 256GB</span>
+            <strong class="total-price" id="total-price">32.990.000₫</strong>
+            <span class="monthly-note" id="monthly-note">Hoặc trả góp 0%: 2.749.000₫ / tháng trong 12 tháng</span>
+          </div>
+          <button type="button" id="order-btn" class="slide-fill-btn"><span>ĐẶT GIỮ MÁY NGAY</span></button>
+        </div>
+        <p class="order-feedback" id="order-feedback"></p>
+      </div>
+    </section>
+
+    <!-- Category Divider -->
+    <div class="category-divider">
+      <span>PHỤ KIỆN GỌN</span>
+    </div>
+
+    <!-- Borderless 3-Col Accessories Strip -->
+    <section id="accessories" class="acc-band">
+      <div class="acc-grid">
+        <article class="acc-item reveal-slide">
+          <div class="acc-media">
+            <img src="../images/acc-1.jpg" alt="Tai nghe không dây nhỏ gọn" />
+          </div>
+          <div class="acc-meta">
+            <h3>TAI NGHE CHỐNG ỒN GỌN TÚI</h3>
+            <span>2.490.000₫</span>
+          </div>
+          <p>Nghe podcast trên xe buýt hoặc họp nhanh ngoài quán cà phê không lẫn tạp âm.</p>
+        </article>
+
+        <article class="acc-item reveal-slide">
+          <div class="acc-media">
+            <img src="../images/acc-2.jpg" alt="Cáp sạc nhanh USB-C bện dù" />
+          </div>
+          <div class="acc-meta">
+            <h3>CỦ SẠC &amp; CÁP DÙ BỀN 35W</h3>
+            <span>690.000₫</span>
+          </div>
+          <p>Sạc đầy 50% trong 25 phút, dây bện chống gãy gập đầu cắm khi bỏ cốp xe.</p>
+        </article>
+
+        <article class="acc-item reveal-slide">
+          <div class="acc-media">
+            <img src="../images/acc-3.jpg" alt="Pin dự phòng nam châm mỏng" />
+          </div>
+          <div class="acc-meta">
+            <h3>PIN NAM CHÂM 5.000MAH</h3>
+            <span>1.190.000₫</span>
+          </div>
+          <p>Hít gọn mặt lưng khi đi du lịch, đủ dùng thêm trọn vẹn một buổi chiều chụp ảnh.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Full-Width Comparison Table -->
+    <section id="compare" class="compare-section">
+      <div class="compare-head reveal-slide">
+        <span class="section-code">BẢNG ĐỐI CHIẾU PHÒNG LAB</span>
+        <h2>So sánh ba phiên bản đầu bảng</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Thông số</th>
+              <th>Apex 17</th>
+              <th>Apex 17 Pro</th>
+              <th>Apex 17 Pro Max</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Chất liệu khung</td>
+              <td>Nhôm tái chế</td>
+              <td>Titan Grade 5</td>
+              <td>Titan Grade 5</td>
+            </tr>
+            <tr>
+              <td>Kích thước màn hình</td>
+              <td>6.3 inch · 120Hz</td>
+              <td>6.3 inch · LTPO</td>
+              <td>6.9 inch · LTPO</td>
+            </tr>
+            <tr>
+              <td>Ống kính Tele</td>
+              <td>2x quang học</td>
+              <td>5x tiềm vọng 120mm</td>
+              <td>5x tiềm vọng 120mm</td>
+            </tr>
+            <tr>
+              <td>Thời lượng pin</td>
+              <td>22 giờ</td>
+              <td>27 giờ</td>
+              <td>33 giờ</td>
+            </tr>
+            <tr>
+              <td>Giá khởi điểm</td>
+              <td>22.990.000₫</td>
+              <td>28.990.000₫</td>
+              <td>32.990.000₫</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Campaign Block (#D9D6D0) -->
+    <section id="care" class="campaign-block">
+      <div class="campaign-grid">
+        <div class="campaign-left reveal-slide">
+          <h2>THU CŨ LÊN ĐỜI TRONG 10 PHÚT.</h2>
+        </div>
+        <div class="campaign-right reveal-slide">
+          <div class="camp-row">
+            <div>
+              <h3>Định giá minh bạch tại quầy</h3>
+              <p>Kiểm tra ngoại quan và dung lượng pin công khai, không ép giá khi đổi máy mới.</p>
+            </div>
+            <span class="circle-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="camp-row">
+            <div>
+              <h3>Dán kính Sapphire miễn phí</h3>
+              <p>Tặng kèm 2 lần thay kính cường lực viền mỏng trong 12 tháng đầu tiên.</p>
+            </div>
+            <span class="circle-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="camp-row">
+            <div>
+              <h3>Bảo hành 1 đổi 1 trong 30 ngày</h3>
+              <p>Đổi máy nguyên hộp ngay nếu phát sinh lỗi phần cứng từ nhà sản xuất.</p>
+            </div>
+            <span class="circle-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="poster-footer">
+    <div class="footer-cols">
+      <div>
+        <span class="footer-brand">KÍNH &amp; TITAN</span>
+        <p>215 Nguyễn Thị Minh Khai, Quận 3 · Mở cửa 09:00 – 21:30</p>
+      </div>
+      <div>
+        <h4>SẢN PHẨM</h4>
+        <a href="#configurator">APEX 17 PRO MAX</a>
+        <a href="#accessories">PHỤ KIỆN GỌN TÚI</a>
+        <a href="#compare">BẢNG THÔNG SỐ</a>
+      </div>
+      <div>
+        <h4>HỖ TRỢ</h4>
+        <span>HOTLINE: 1800 6890</span>
+        <span>GIAO NHANH 2 GIỜ NỘI THÀNH</span>
+      </div>
+    </div>
+    <div class="footer-year-bar">
+      <span class="giant-year" aria-hidden="true">2026</span>
+      <span class="copy-note">KÍNH &amp; TITAN MOBILE · TẤT CẢ THIẾT BỊ CHÍNH HÃNG</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

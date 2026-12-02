@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHỢ SỚM — Chợ Nông Sản &amp; Thực Phẩm Sạch Theo Mùa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="organic-nav">
+    <a href="#top" class="brand-mark">- CHỢ SỚM</a>
+    <nav class="pill-links" aria-label="Điều hướng chính">
+      <a href="#today-harvest">THU HOẠCH</a>
+      <a href="#journey">HÀNH TRÌNH 6 GIỜ</a>
+      <a href="#seasons">BỐN MÙA</a>
+      <a href="#reserve">ĐẶT GIỎ</a>
+    </nav>
+    <div class="nav-right">
+      <button type="button" id="atmosphere-toggle" class="mode-pill">CHỢ CHIỀU</button>
+      <a href="#reserve" class="cart-pill">GIỎ TUẦN <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Sage Hero with Massive Anton Display & Floating Organic Photos -->
+    <section class="organic-hero">
+      <div class="float-photo float-left" id="float-a">
+        <img src="../images/hero.jpg" alt="Cảnh vườn rau sớm mai" />
+      </div>
+      <div class="float-photo float-right" id="float-b">
+        <img src="../images/item-1.jpg" alt="Rau xanh tươi vừa cắt hái" />
+      </div>
+
+      <div class="hero-stage">
+        <span class="hero-kicker reveal-up">ĐỨC TRỌNG · CỦ CHI · LONG AN · CẮT LÚC 04:00</span>
+        <h1 class="anton-hero reveal-up">TỪ VƯỜN<br />LÊN BẾP.</h1>
+        <div class="hero-subsplit reveal-up">
+          <p>
+            Rau ăn lá, củ quả, trứng gà thả vườn và trái cây theo mùa từ 18 hộ nông dân liên kết, giao tận cửa trước giờ nấu cơm trưa.
+          </p>
+          <span class="origin-tag">18 HỘ NÔNG DÂN · KHÔNG KHO LẠNH · THÙNG TÁI SỬ DỤNG</span>
+        </div>
+      </div>
+
+      <!-- Weekly Basket Quick Dock -->
+      <form class="dock-bar reveal-up" id="quick-dock">
+        <label class="dock-field">
+          <span>CHỌN LOẠI GIỎ</span>
+          <select id="dock-cabin">
+            <option value="290000">Giỏ 2 Người · 4kg (290.000₫/tuần)</option>
+            <option value="440000">Giỏ Gia Đình · 7kg (440.000₫/tuần)</option>
+            <option value="590000">Giỏ Đầy Đủ · 10kg (590.000₫/tuần)</option>
+          </select>
+        </label>
+        <label class="dock-field">
+          <span>SỐ TUẦN</span>
+          <input type="number" id="dock-nights" min="1" max="12" value="2" />
+        </label>
+        <label class="dock-field">
+          <span>KHẨU PHẦN</span>
+          <input type="number" id="dock-guests" min="1" max="8" value="3" />
+        </label>
+        <div class="dock-total">
+          <span>TẠM TÍNH</span>
+          <strong id="dock-price">580.000₫</strong>
+        </div>
+        <button type="submit" class="dock-submit">ĐẶT GIỎ TUẦN</button>
+      </form>
+    </section>
+
+    <!-- Olive Harvest Grid (5rem top radius) -->
+    <section id="today-harvest" class="rounded-band band-olive">
+      <div class="band-inner">
+        <div class="harvest-header reveal-up">
+          <div>
+            <span class="section-tag">THU HOẠCH SÁNG NAY</span>
+            <h2 class="anton-title">GIỎ RAU<br />HÔM NAY.</h2>
+          </div>
+          <a href="#reserve" class="circle-cta">ĐẶT<br />NGAY</a>
+        </div>
+
+        <div class="harvest-grid">
+          <article class="harvest-card reveal-up">
+            <div class="card-media">
+              <img src="../images/item-1.jpg" alt="Rau ăn lá tươi xanh" />
+              <div class="blur-overlay">
+                <button type="button" class="quick-add-btn" data-item="Rau Ăn Lá · Đức Trọng">CHỌN THÊM VÀO GIỎ</button>
+              </div>
+            </div>
+            <div class="card-meta">
+              <span>NHÓM RAU LÁ · ĐỨC TRỌNG</span>
+              <h3>Cải Ngọt, Mồng Tơi &amp; Xà Lách</h3>
+              <p>Cắt sát gốc lúc 4 giờ sáng khi sương chưa tan, giữ độ giòn ngọt 5 ngày.</p>
+            </div>
+          </article>
+
+          <article class="harvest-card reveal-up">
+            <div class="card-media">
+              <img src="../images/item-2.jpg" alt="Củ quả tươi cà rốt cà chua" />
+              <div class="blur-overlay">
+                <button type="button" class="quick-add-btn" data-item="Củ Quả Tươi · Củ Chi">CHỌN THÊM VÀO GIỎ</button>
+              </div>
+            </div>
+            <div class="card-meta">
+              <span>NHÓM CỦ QUẢ · CỦ CHI</span>
+              <h3>Cà Chua Beef, Bí Đỏ &amp; Cà Rốt</h3>
+              <p>Trồng đất thịt tơi xốp, chín tự nhiên trên cây để nấu canh hoặc ép nước.</p>
+            </div>
+          </article>
+
+          <article class="harvest-card reveal-up">
+            <div class="card-media">
+              <img src="../images/item-3.jpg" alt="Trứng gà ta vỏ nâu" />
+              <div class="blur-overlay">
+                <button type="button" class="quick-add-btn" data-item="Trứng Gà Thả Vườn · Long An">CHỌN THÊM VÀO GIỎ</button>
+              </div>
+            </div>
+            <div class="card-meta">
+              <span>CHĂN THẢ · LONG AN</span>
+              <h3>Trứng Gà Ta Thả Vườn</h3>
+              <p>Gà ăn bắp hạt và rau xanh quanh vườn cây ăn trái, lòng đỏ đậm màu.</p>
+            </div>
+          </article>
+
+          <article class="harvest-card reveal-up">
+            <div class="card-media">
+              <img src="../images/item-4.jpg" alt="Trái cây tươi theo mùa" />
+              <div class="blur-overlay">
+                <button type="button" class="quick-add-btn" data-item="Trái Cây Theo Mùa · Đồng Nai">CHỌN THÊM VÀO GIỎ</button>
+              </div>
+            </div>
+            <div class="card-meta">
+              <span>TRÁI CÂY MÙA · ĐỒNG NAI</span>
+              <h3>Xoài Cát, Ổi Lê &amp; Bơ Sáp</h3>
+              <p>Hái già quả, ủ rơm tự nhiên không nhúng thuốc thúc chín cho cả nhà.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cream 6-Hour Journey -->
+    <section id="journey" class="rounded-band band-cream">
+      <div class="band-inner journey-layout">
+        <div class="journey-photos reveal-up">
+          <img src="../images/farm-1.jpg" alt="Vườn rau buổi sáng sớm" class="farm-main" />
+          <img src="../images/farm-2.jpg" alt="Thùng gỗ đựng rau thu hoạch" class="farm-sub" />
+        </div>
+        <div class="journey-copy reveal-up">
+          <span class="section-tag">QUY TRÌNH BỎ QUA KHO LẠNH</span>
+          <h2>Hành trình 6 giờ từ luống rau đến bếp nhà</h2>
+          <p>Chúng tôi cắt đúng phần đặt trước để rau giữ nguyên hương vị tươi mới như vừa hái ngoài chợ quê.</p>
+          <div class="journey-steps">
+            <div class="j-step">
+              <strong>04:00 · Thu hoạch theo đơn đã đặt</strong>
+              <span>Chỉ cắt đúng số lượng khách đặt trước tối hôm qua, không để rau tồn qua ngày.</span>
+            </div>
+            <div class="j-step">
+              <strong>06:30 · Phân loại &amp; bó dây chuối</strong>
+              <span>Gạt sạch đất cát, bó bằng dây chuối khô và xếp vào thùng nhựa tái sử dụng.</span>
+            </div>
+            <div class="j-step">
+              <strong>09:30 – 11:30 · Giao tận cửa bếp</strong>
+              <span>Nhận thùng mới và trả lại thùng tuần trước, giảm 100% túi ni-lông dùng một lần.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moss 4-Season Selector -->
+    <section id="seasons" class="rounded-band band-moss">
+      <div class="band-inner">
+        <span class="section-tag">LỊCH NÔNG SẢN</span>
+        <h2 class="reveal-up">Mùa nào thức nấy suốt bốn quý</h2>
+        <div class="season-tabs reveal-up" role="tablist" aria-label="Chọn mùa thu hoạch">
+          <button type="button" class="season-tab is-active" role="tab" aria-selected="true" data-season="spring">THÁNG 1–3 · CẢI NGỌT</button>
+          <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="summer">THÁNG 4–6 · MƯỚP &amp; MĂNG</button>
+          <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="autumn">THÁNG 7–9 · BÍ ĐỎ</button>
+          <button type="button" class="season-tab" role="tab" aria-selected="false" data-season="winter">THÁNG 10–12 · BƠ SÁP</button>
+        </div>
+        <div class="season-story reveal-up" id="season-story" aria-live="polite">
+          <h3>Tháng 1 – Tháng 3: Thời tiết mát mẻ cho rau ăn lá</h3>
+          <p>Cải thìa, xà lách mỡ, súp lơ xanh và dâu tây đất ngọt đậm. Thích hợp cho các món luộc chấm trứng, canh thanh mát và salad buổi trưa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confirmation Band -->
+    <section id="reserve" class="rounded-band band-sage-deep">
+      <div class="band-inner split-confirm">
+        <div class="reveal-up">
+          <span class="section-tag">LINH HOẠT THỰC ĐƠN</span>
+          <h2>Đổi món trước 20:00 tối hôm trước</h2>
+          <p>Nếu nhà bạn không ăn được khổ qua hoặc rau mùi, chỉ cần ghi chú để bếp vườn đổi sang bí xanh, rau muống hoặc đậu bắp cùng trọng lượng.</p>
+        </div>
+        <div class="confirm-status reveal-up" id="reserve-feedback" aria-live="polite">
+          Chọn gói giỏ rau ở thanh đầu trang hoặc bấm “Chọn thêm vào giỏ” trên từng nhóm nông sản để xem tổng dự kiến.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="organic-footer">
+    <div class="footer-grid">
+      <div class="footer-newsletter">
+        <span class="footer-label">NHẬN BẢNG RAU ĐẦU TUẦN QUA EMAIL</span>
+        <form id="newsletter-form" class="underline-form">
+          <input type="email" id="newsletter-email" placeholder="NHẬP EMAIL CỦA BẠN" aria-label="Email nhận lịch rau" />
+          <button type="submit">ĐĂNG KÝ</button>
+        </form>
+        <p id="newsletter-msg" class="newsletter-msg" aria-live="polite"></p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <span class="footer-label">VÙNG TRỒNG</span>
+          <a href="#today-harvest">ĐỨC TRỌNG · LÂM ĐỒNG</a>
+          <a href="#today-harvest">CỦ CHI · TP. HCM</a>
+          <a href="#today-harvest">CẦN GIUỘC · LONG AN</a>
+        </div>
+        <div>
+          <span class="footer-label">LỊCH GIAO</span>
+          <a href="#reserve">SÁNG THỨ BA · 09:30–11:30</a>
+          <a href="#reserve">SÁNG THỨ SÁU · 09:30–11:30</a>
+          <a href="#journey">TRẢ THÙNG TÁI SỬ DỤNG</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>CHỢ SỚM · ĐIỂM TẬP KẾT NÔNG SẢN ĐỨC TRỌNG – TP. HCM</span>
+      <span>GIAO SÁNG THỨ BA &amp; THỨ SÁU HẰNG TUẦN</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIGHT PRESS. — Independent Vinyl &amp; Tape Imprint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <a href="#portal" class="nav-wordmark">NIGHT PRESS<span class="amber-dot">.</span></a>
+    <nav aria-label="Primary navigation" class="nav-links">
+      <a href="#statement">ETHOS</a>
+      <a href="#releases">CATALOGUE</a>
+      <a href="#roster">ROSTER</a>
+      <a href="#dates">DATES</a>
+    </nav>
+    <a href="#close" class="nav-pill">MAILING LIST</a>
+  </header>
+
+  <main>
+    <!-- 1. Tall Portal Hero (~250vh with Sticky 100vh Stage) -->
+    <section id="portal" class="portal-hero">
+      <div class="portal-stage" id="portal-stage">
+        <!-- Layer 1: Full-bleed image starting overscaled -->
+        <div class="portal-image-wrap" id="portal-image">
+          <img src="../images/hero.jpg" alt="Analog mixing console in low amber light" />
+        </div>
+
+        <!-- Layer 2: Duotone wash (amber + teal at mix-blend-mode overlay) -->
+        <div class="portal-duotone" id="portal-duotone" aria-hidden="true"></div>
+
+        <!-- Layer 3: Radial vignette veil -->
+        <div class="portal-veil" aria-hidden="true"></div>
+
+        <!-- Layer 4: Two opaque solid panels meeting at center -->
+        <div class="portal-panel panel-left" id="panel-left" aria-hidden="true"></div>
+        <div class="portal-panel panel-right" id="panel-right" aria-hidden="true"></div>
+
+        <!-- Layer 5: Two small glowing accent dots travelling to opposite corners -->
+        <span class="accent-dot dot-amber" id="dot-amber" aria-hidden="true"></span>
+        <span class="accent-dot dot-teal" id="dot-teal" aria-hidden="true"></span>
+
+        <!-- Layer 6: Split wordmark on top -->
+        <h1 class="portal-title" id="portal-title" aria-label="Night Press">
+          <span class="title-half title-left" id="title-left">NIGHT</span>
+          <span class="title-half title-right" id="title-right">PRESS</span>
+        </h1>
+
+        <!-- Layer 7: Corner metadata pinned to top and bottom edges -->
+        <div class="corner-meta meta-tl">NP-001 — NP-014</div>
+        <div class="corner-meta meta-tr">SAIGON / TOKYO</div>
+        <div class="corner-meta meta-bl">SCROLL TO PART</div>
+        <div class="corner-meta meta-br">ANALOG PRESSINGS · 2026</div>
+      </div>
+    </section>
+
+    <!-- 2. Full-Height Statement Fold -->
+    <section id="statement" class="statement-fold">
+      <div class="statement-circle" id="statement-circle" aria-hidden="true">
+        <img src="../images/circle.jpg" alt="" />
+      </div>
+      <div class="statement-inner reveal-once">
+        <span class="section-label">LABEL STATEMENT</span>
+        <p class="statement-copy">
+          Small-batch lathe cuts, reel transfers, and <span class="txt-amber">late-night hardware sessions</span> pressed straight to 180g vinyl.
+        </p>
+        <div class="index-numeral" aria-hidden="true">01</div>
+      </div>
+    </section>
+
+    <!-- 3. Two-Column Releases Section with Physical Throwable Deck -->
+    <section id="releases" class="releases-section">
+      <div class="releases-copy reveal-once">
+        <span class="section-label txt-teal">CURRENT ARCHIVE · 05 EDITIONS</span>
+        <h2>Physical sleeves from the current pressing run.</h2>
+        <p class="releases-lede">
+          Five numbered editions mastered directly from quarter-inch stereo tape. Drag or flick the sleeve stack to cycle through the catalogue, or use the left and right arrow keys.
+        </p>
+        <div class="releases-actions">
+          <button type="button" class="pill-btn" id="deck-next-btn">FLIP NEXT SLEEVE</button>
+          <a href="#dates" class="pill-btn pill-muted">LABEL NIGHTS</a>
+        </div>
+      </div>
+
+      <div class="deck-column reveal-once">
+        <div class="card-deck" id="card-deck" tabindex="0" role="region" aria-label="Throwable release sleeves">
+          <article class="deck-card" data-code="NP-014">
+            <img src="../images/rel-5.jpg" alt="Turntable platter and vinyl sleeve NP-014" />
+            <div class="card-meta">
+              <span class="card-code">NP-014 · 12" LP · 300 COPIES</span>
+              <h3>Koji Tanaka — Static Harbour</h3>
+              <span class="card-date">RELEASED 14 NOV 2026</span>
+            </div>
+          </article>
+
+          <article class="deck-card" data-code="NP-013">
+            <img src="../images/rel-4.jpg" alt="Sony reel to reel tape recorder NP-013" />
+            <div class="card-meta">
+              <span class="card-code">NP-013 · REEL / TAPE · 150 COPIES</span>
+              <h3>Maren Lind — Quarter Inch Study</h3>
+              <span class="card-date">RELEASED 02 OCT 2026</span>
+            </div>
+          </article>
+
+          <article class="deck-card" data-code="NP-012">
+            <img src="../images/rel-3.jpg" alt="Rain reflections at night NP-012" />
+            <div class="card-meta">
+              <span class="card-code">NP-012 · 12" EP · 250 COPIES</span>
+              <h3>Sora &amp; Minh — Sodium Rain</h3>
+              <span class="card-date">RELEASED 19 AUG 2026</span>
+            </div>
+          </article>
+
+          <article class="deck-card" data-code="NP-011">
+            <img src="../images/rel-2.jpg" alt="Doepfer analog modular synthesizer NP-011" />
+            <div class="card-meta">
+              <span class="card-code">NP-011 · 12" LP · 300 COPIES</span>
+              <h3>Taro Sato — Voltage Drift</h3>
+              <span class="card-date">RELEASED 04 JUN 2026</span>
+            </div>
+          </article>
+
+          <article class="deck-card" data-code="NP-010">
+            <img src="../images/rel-1.jpg" alt="Audio cassette edition NP-010" />
+            <div class="card-meta">
+              <span class="card-code">NP-010 · CHROME TAPE · 100 COPIES</span>
+              <h3>Linh Tran — Night Bus Dubs</h3>
+              <span class="card-date">RELEASED 18 APR 2026</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="deck-footer">
+          <span class="deck-hint">DRAG CARD OR PRESS ARROWS</span>
+          <div class="deck-dots" id="deck-dots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hairline Roster -->
+    <section id="roster" class="roster-section">
+      <div class="section-head reveal-once">
+        <span class="section-label txt-amber">IMPRINT ROSTER</span>
+        <h2>Artists on the catalogue</h2>
+      </div>
+      <div class="roster-list">
+        <div class="roster-row reveal-once">
+          <span class="roster-role txt-amber">MODULAR / AMBIENT</span>
+          <strong class="roster-name">Taro Sato</strong>
+          <span class="roster-count">04 RELEASES</span>
+        </div>
+        <div class="roster-row reveal-once">
+          <span class="roster-role txt-teal">TAPE LOOPS / DUB</span>
+          <strong class="roster-name">Linh Tran</strong>
+          <span class="roster-count">03 RELEASES</span>
+        </div>
+        <div class="roster-row reveal-once">
+          <span class="roster-role txt-amber">FIELD / CONCRETE</span>
+          <strong class="roster-name">Maren Lind</strong>
+          <span class="roster-count">02 RELEASES</span>
+        </div>
+        <div class="roster-row reveal-once">
+          <span class="roster-role txt-teal">ELECTROACOUSTIC</span>
+          <strong class="roster-name">Koji Tanaka</strong>
+          <span class="roster-count">03 RELEASES</span>
+        </div>
+        <div class="roster-row reveal-once">
+          <span class="roster-role txt-amber">DUO / HARDWARE</span>
+          <strong class="roster-name">Sora &amp; Minh</strong>
+          <span class="roster-count">02 RELEASES</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Dates Table -->
+    <section id="dates" class="dates-section">
+      <div class="section-head reveal-once">
+        <span class="section-label txt-teal">LISTENING SESSIONS</span>
+        <h2>Upcoming label dates</h2>
+      </div>
+      <div class="dates-table" role="table" aria-label="Label listening dates">
+        <div class="dates-header" role="row">
+          <span role="columnheader">DATE</span>
+          <span role="columnheader">CITY</span>
+          <span role="columnheader">ROOM</span>
+          <span role="columnheader">PROGRAMME</span>
+        </div>
+        <div class="dates-row reveal-once" role="row">
+          <strong role="cell">12 DEC 2026</strong>
+          <span role="cell">SAIGON</span>
+          <span role="cell">OBSERVATORY ROOM B</span>
+          <span role="cell">NP-014 LAUNCH · KOJI TANAKA</span>
+        </div>
+        <div class="dates-row reveal-once" role="row">
+          <strong role="cell">19 DEC 2026</strong>
+          <span role="cell">HANOI</span>
+          <span role="cell">MANZI STUDIO</span>
+          <span role="cell">TAPE PLAYBACK · LINH TRAN</span>
+        </div>
+        <div class="dates-row reveal-once" role="row">
+          <strong role="cell">09 JAN 2027</strong>
+          <span role="cell">TOKYO</span>
+          <span role="cell">FORESTLIMIT HATAGAYA</span>
+          <span role="cell">NP-011 / NP-012 SET</span>
+        </div>
+        <div class="dates-row reveal-once" role="row">
+          <strong role="cell">23 JAN 2027</strong>
+          <span role="cell">BERLIN</span>
+          <span role="cell">ARENA GLASHAUS</span>
+          <span role="cell">MAREN LIND REEL SET</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Close with Edge-Cropped Full-Width Wordmark -->
+    <section id="close" class="close-section">
+      <div class="close-top reveal-once">
+        <div class="close-copy">
+          <h2>Receive test pressing dispatches before general stock.</h2>
+          <p class="fine-print">Four emails per year when new lacquers leave the cutting room. No trackers, no third-party syndication.</p>
+        </div>
+        <div class="close-actions">
+          <button type="button" class="pill-btn" id="dispatch-btn">JOIN DISPATCH</button>
+          <a href="#portal" class="pill-btn pill-muted">BACK TO TOP</a>
+        </div>
+      </div>
+
+      <footer class="close-footer">
+        <span>NIGHT PRESS RECORDS · CATALOGUE NP-001 TO NP-014</span>
+        <span id="dispatch-status">PRESSING ARCHIVE OPEN</span>
+      </footer>
+
+      <div class="cropped-wordmark" aria-hidden="true">NIGHT PRESS</div>
+    </section>
+  </main>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

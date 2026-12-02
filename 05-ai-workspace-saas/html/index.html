@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NHỊP SỐNG — Nhật Ký Sức Khỏe &amp; Thói Quen Mỗi Ngày</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="soft-nav-wrap">
+    <div class="soft-nav">
+      <a href="#top" class="soft-brand">
+        <span class="coral-orb" aria-hidden="true"></span>
+        <span>NhịpSống</span>
+      </a>
+      <nav aria-label="Điều hướng">
+        <a href="#scenarios">Nhịp Hằng Ngày</a>
+        <a href="#workbench">Sổ Tay Nhanh</a>
+        <a href="#pricing">Mục Tiêu Nước</a>
+        <a href="#faq">Hỏi Đáp</a>
+      </nav>
+      <a href="#pricing" class="stone-pill">Tính Chỉ Số</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Center-aligned Softly Hero with Blurred Pastel Blobs -->
+    <section class="soft-hero">
+      <div class="blob blob-peach" aria-hidden="true"></div>
+      <div class="blob blob-lavender" aria-hidden="true"></div>
+
+      <div class="hero-content reveal-up">
+        <span class="soft-chip">SỔ TAY SỨC KHỎE NHẸ NHÀNG MỖI NGÀY</span>
+        <h1>Ngủ đủ giấc,<br /><em>thở chậm lại</em> giữa bộn bề.</h1>
+        <p class="hero-sub">
+          Ghi nhanh thói quen ăn ngủ, đi bộ và lượng nước uống trong 30 giây — không thông báo thúc ép, không bảng biểu căng thẳng.
+        </p>
+        <div class="hero-ctas">
+          <a href="#workbench" class="btn-coral">Mở sổ ghi chú hôm nay</a>
+          <a href="#pricing" class="btn-white">Tính lượng nước theo cân nặng</a>
+        </div>
+      </div>
+
+      <!-- Cascading Wellness Visual Cards -->
+      <div class="cascade-stage reveal-up">
+        <div class="cascade-card card-sage">
+          <img src="../images/photo-2.jpg" alt="Giờ nghỉ trưa nhẹ nhàng" />
+          <span>12:30 · Nghỉ Mắt 20 Phút</span>
+        </div>
+        <div class="cascade-card card-center">
+          <img src="../images/hero.jpg" alt="Vận động nhẹ buổi sáng" />
+          <div class="breathe-bar">
+            <button type="button" id="breathe-btn" class="breathe-pill">Hít vào 4 giây · Thở ra 6 giây</button>
+          </div>
+        </div>
+        <div class="cascade-card card-lav">
+          <img src="../images/photo-3.jpg" alt="Ngủ sớm trước 23 giờ" />
+          <span>22:30 · Khép Màn Hình</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Scenario Scroll Strip -->
+    <section id="scenarios" class="scenarios-section">
+      <div class="section-head reveal-up">
+        <h2>Bốn thói quen nhỏ dễ duy trì cả tuần</h2>
+        <p>Kéo ngang hoặc cuộn nhẹ qua từng mốc thời gian quen thuộc trong ngày.</p>
+      </div>
+      <div class="scenario-scroll">
+        <article class="scenario-card reveal-up">
+          <div class="scenario-img">
+            <img src="../images/habit-1.jpg" alt="Cốc nước lọc buổi sáng" />
+          </div>
+          <span class="scenario-time">06:45 SÁNG</span>
+          <h3>Một ly nước lọc ấm</h3>
+          <p>Bù nước sau 7 tiếng ngủ đêm trước khi pha tách cà phê đầu tiên.</p>
+        </article>
+        <article class="scenario-card reveal-up">
+          <div class="scenario-img">
+            <img src="../images/habit-3.jpg" alt="Bữa sáng lành mạnh" />
+          </div>
+          <span class="scenario-time">07:30 SÁNG</span>
+          <h3>Bữa sáng đủ chất xơ</h3>
+          <p>Ưu tiên đạm nhẹ và trái cây tươi để không buồn ngủ lúc 10 giờ.</p>
+        </article>
+        <article class="scenario-card reveal-up">
+          <div class="scenario-img">
+            <img src="../images/habit-2.jpg" alt="Đi bộ dưới tán cây công viên" />
+          </div>
+          <span class="scenario-time">17:45 CHIỀU</span>
+          <h3>Đi bộ không tai nghe</h3>
+          <p>Cho mắt nhìn xa ngoài trời xanh 30 phút sau cả ngày ngồi trước màn hình.</p>
+        </article>
+        <article class="scenario-card reveal-up">
+          <div class="scenario-img">
+            <img src="../images/habit-4.jpg" alt="Đọc sách thư giãn trước khi ngủ" />
+          </div>
+          <span class="scenario-time">22:15 TỐI</span>
+          <h3>Đọc 10 trang sách giấy</h3>
+          <p>Đặt điện thoại sang bàn khác để vào giấc ngủ tự nhiên trước 23 giờ.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live Interactive Daily Habit Workbench -->
+    <section id="workbench" class="workbench-section">
+      <div class="section-head reveal-up">
+        <h2>Trang nháp sinh hoạt trong ngày</h2>
+        <p>Chỉnh sửa trực tiếp bên trái để hệ thống gom thành các ý chính bên phải.</p>
+      </div>
+
+      <div class="live-canvas reveal-up">
+        <div class="canvas-pane editor-pane">
+          <div class="pane-bar">
+            <span>NHẬT KÝ SINH HOẠT · HÔM NAY</span>
+            <span class="shortcut-hint">Gõ để cập nhật</span>
+          </div>
+          <textarea id="raw-note" rows="7" aria-label="Ghi chú sinh hoạt hôm nay">06:45 Thức dậy, uống 300ml nước ấm.
+- Ăn sáng: phở gà ít bánh, 1 ly cà phê đen không đường.
+- 12:30 Nghỉ trưa 20 phút, không xem điện thoại.
+- 17:45 Đi bộ quanh công viên 35 phút (khoảng 4.200 bước).
+- Mục tiêu tối nay: tắt màn hình trước 22:30.</textarea>
+          <div class="pane-actions">
+            <button type="button" class="action-btn is-active" data-mode="tasks">Việc đã ghi</button>
+            <button type="button" class="action-btn" data-mode="summary">Tổng kết nhịp</button>
+            <button type="button" class="action-btn" data-mode="brief">Lời nhắc tối</button>
+          </div>
+        </div>
+
+        <div class="canvas-pane output-pane" aria-live="polite">
+          <div class="pane-bar">
+            <span>GỢI Ý CÂN BẰNG</span>
+            <span id="word-count">48 từ</span>
+          </div>
+          <div id="ai-output" class="ai-output-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tilted Diary Notes Grid -->
+    <section class="diary-section">
+      <div class="diary-grid">
+        <blockquote class="diary-card tilt-left reveal-up">
+          <p>“Từ ngày chỉ giữ ba gạch đầu dòng mỗi tối thay vì lịch dày đặc 15 việc, mình ngủ ngon hẳn và bớt tự trách khi lỡ bận đột xuất.”</p>
+          <footer>
+            <span class="sig-rule" aria-hidden="true"></span>
+            <em>Minh Thư, biên tập sách</em>
+          </footer>
+        </blockquote>
+        <blockquote class="diary-card tilt-right reveal-up">
+          <p>“Đặt một ly nước đầy ngay cạnh bàn làm việc buổi sáng và đi bộ 20 phút chiều giúp lưng cổ đỡ mỏi hơn rất nhiều.”</p>
+          <footer>
+            <span class="sig-rule" aria-hidden="true"></span>
+            <em>Hoàng Nam, kỹ sư phần mềm</em>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Water & Steps Calculator -->
+    <section id="pricing" class="pricing-band">
+      <div class="pricing-box reveal-up">
+        <div class="pricing-left">
+          <h2>Tính lượng nước &amp; nhịp nghỉ mỗi ngày</h2>
+          <p>Kéo thanh trượt theo cân nặng để biết lượng nước lọc nên bổ sung phù hợp.</p>
+          <label class="seat-control">
+            <span>Cân nặng hiện tại: <strong id="seat-count">60 kg</strong></span>
+            <input type="range" id="seat-slider" min="40" max="100" value="60" />
+          </label>
+          <div class="billing-toggle" role="group" aria-label="Cường độ vận động">
+            <button type="button" class="bill-btn is-active" data-cycle="monthly">Ngày làm việc văn phòng</button>
+            <button type="button" class="bill-btn" data-cycle="yearly">Ngày có chạy bộ / thể thao</button>
+          </div>
+        </div>
+
+        <div class="pricing-right">
+          <div class="price-display">
+            <span class="price-label">LƯỢNG NƯỚC KHUYẾN NGHỊ</span>
+            <strong class="price-amount" id="price-amount">1.980 ml</strong>
+            <span class="price-unit" id="price-unit">/ ngày cho người 60 kg (khoảng 8 ly nước)</span>
+          </div>
+          <ul class="included-list">
+            <li>Chia đều 200–250ml mỗi 90 phút, không đợi lúc khát mới uống</li>
+            <li>Bổ sung thêm 350ml nước lọc sau mỗi 30 phút ra mồ hôi</li>
+            <li>Hạn chế trà đặc và cà phê sau 15:00 chiều để ngủ sâu</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Rotating-Plus FAQ Accordion -->
+    <section id="faq" class="faq-section">
+      <div class="section-head reveal-up">
+        <h2>Vài thắc mắc thường gặp</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal-up">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Nếu hôm đó tăng ca về trễ thì có cần ép đủ 8 thói quen không?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body">
+            <p>Không cần. Chỉ cần giữ một ly nước lọc trước khi ngủ và đặt điện thoại xa gối 1 mét là đã tính một ngày trọn vẹn.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Tôi hay quên uống nước khi tập trung họp liên tục?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body">
+            <p>Hãy dùng bình thủy tinh nhỏ 250ml thay vì bình 2 lít. Mỗi lần đứng dậy đi rót nước là một lần thư giãn cột sống tự nhiên.</p>
+          </div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button type="button" class="faq-trigger" aria-expanded="false">
+            <span>Đọc sách giấy bao nhiêu trang mỗi tối là vừa?</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-body">
+            <p>Chỉ cần 6 đến 10 trang dưới ánh đèn vàng dịu. Quan trọng là nhịp chuyển từ màn hình xanh sang trạng thái nghỉ ngơi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-bar">
+    <span>NhịpSống · Sổ tay thói quen lành mạnh hằng ngày</span>
+    <span>Sống chậm lại một chút để khỏe hơn mỗi tuần</span>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

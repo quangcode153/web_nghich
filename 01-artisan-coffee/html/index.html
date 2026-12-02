@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SÁNG ĐẦU NGÕ — Deep Red Coffee &amp; Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-photo"></div>
+    <div class="ambient-glow"></div>
+    <div class="dot-grid"></div>
+  </div>
+
+  <header class="deep-nav" id="main-nav">
+    <a href="#top" class="brand">Sáng Đầu Ngõ.</a>
+    <nav aria-label="Điều hướng chính" class="main-nav">
+      <a href="#lots">Hạt Phục Vụ</a>
+      <a href="#ledger">Thực Đơn</a>
+      <a href="#spaces">Góc Ngồi</a>
+      <a href="#calculator">Pha Tại Nhà</a>
+    </nav>
+    <a href="#calculator" class="nav-pill">Tính Tỷ Lệ</a>
+  </header>
+
+  <main id="top">
+    <!-- Atmospheric Deep Red Hero -->
+    <section class="deep-hero">
+      <div class="hero-copy">
+        <h1 class="reveal">Ly cà phê sáng,<br /><em>chỗ ngồi yên</em> đầu ngày.</h1>
+        <p class="hero-lead reveal">
+          Mở cửa từ 06:30 với phin truyền thống, bánh mì nóng giòn và dãy bàn gỗ có ổ cắm điện sẵn cho một ngày làm việc nhẹ đầu.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#lots" class="btn-solid">Xem các loại hạt</a>
+          <a href="#ledger" class="btn-ghost">Thực đơn tại quầy</a>
+        </div>
+        <dl class="hero-telemetry reveal">
+          <div><dt>Giờ mở cửa</dt><dd>06:30</dd></div>
+          <div><dt>Ổ cắm mỗi bàn</dt><dd>100%</dd></div>
+          <div><dt>Wifi ổn định</dt><dd>300 Mbps</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visuals">
+        <figure class="float-plate parallax-up">
+          <img src="../images/hero-pour.jpg" alt="Rót nước pha cà phê thủ công buổi sáng" />
+          <figcaption>PHA MỚI TỪNG LY · 42 PHAN KẾ BÍNH</figcaption>
+        </figure>
+        <figure class="float-plate-sm parallax-down">
+          <img src="../images/bean-2.jpg" alt="Tách espresso đậm đà buổi sáng" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4 Coffee Lots with Floating Parallax -->
+    <section id="lots" class="lots-section">
+      <div class="section-head reveal">
+        <h2>Bốn loại hạt đang phục vụ</h2>
+        <p>Chọn từng loại hạt để xem nốt hương, độ đậm và cách pha hợp gu nhất.</p>
+      </div>
+      <div class="lots-grid">
+        <article class="lot-band is-active parallax-up reveal" tabindex="0">
+          <img src="../images/bean-1.jpg" alt="Hạt cà phê rang Cầu Đất" class="lot-photo" />
+          <div class="lot-body">
+            <span class="lot-origin">LÂM ĐỒNG · 1.650M</span>
+            <h3>Cầu Đất Hài Hòa</h3>
+            <p class="lot-notes">Cam chín · Mật mía · Hạt phỉ</p>
+            <div class="lot-meta"><span>Nóng / Đá</span><span>280.000₫ / 250g</span></div>
+          </div>
+        </article>
+        <article class="lot-band parallax-down reveal" tabindex="0">
+          <img src="../images/bean-2.jpg" alt="Shot Espresso đậm đà" class="lot-photo" />
+          <div class="lot-body">
+            <span class="lot-origin">ĐẮK NÔNG · 920M</span>
+            <h3>Đậm Đà Phin Sáng</h3>
+            <p class="lot-notes">Sô-cô-la đen · Mạch nha · Bùi</p>
+            <div class="lot-meta"><span>Sữa đá</span><span>220.000₫ / 250g</span></div>
+          </div>
+        </article>
+        <article class="lot-band parallax-up reveal" tabindex="0">
+          <img src="../images/bean-3.jpg" alt="Cà phê lọc thanh nhẹ" class="lot-photo" />
+          <div class="lot-body">
+            <span class="lot-origin">SƠN LA · 1.380M</span>
+            <h3>Trà Hoa Tây Bắc</h3>
+            <p class="lot-notes">Mận chín · Trà đen · Hoa nhài</p>
+            <div class="lot-meta"><span>Pour-over</span><span>290.000₫ / 250g</span></div>
+          </div>
+        </article>
+        <article class="lot-band parallax-down reveal" tabindex="0">
+          <img src="../images/bean-4.jpg" alt="Chai Cold Brew ủ lạnh" class="lot-photo" />
+          <div class="lot-body">
+            <span class="lot-origin">Ủ LẠNH · 18 GIỜ</span>
+            <h3>Cold Brew Cam Sả</h3>
+            <p class="lot-notes">Cam vàng · Sả tươi · Dịu mát</p>
+            <div class="lot-meta"><span>Uống liền</span><span>65.000₫ / chai</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visual Menu -->
+    <section id="ledger" class="ledger-section">
+      <div class="ledger-intro reveal">
+        <h2>Thực đơn sáng &amp; đồ ăn nhẹ</h2>
+        <p>Pha chế ngay khi gọi món, dùng sữa tươi thanh trùng và bánh nướng mới mỗi sáng.</p>
+        <div class="filter-pills" role="group" aria-label="Lọc nhóm đồ uống">
+          <button type="button" class="pill is-active" data-filter="all">Tất cả (7 món)</button>
+          <button type="button" class="pill" data-filter="coffee">Cà phê</button>
+          <button type="button" class="pill" data-filter="tea">Trà &amp; Matcha</button>
+          <button type="button" class="pill" data-filter="bakery">Bánh Sáng</button>
+        </div>
+        <div class="menu-spotlight">
+          <img src="../images/menu-1.jpg" alt="Món đang xem trong thực đơn" id="menu-preview-img" />
+          <div class="spotlight-caption" id="menu-preview-caption">Cà Phê Sữa Đá Phin Chậm · 38.000₫</div>
+        </div>
+      </div>
+
+      <div class="ledger-list reveal" id="menu-ledger">
+        <div class="ledger-row" data-cat="coffee" data-img="../images/menu-1.jpg" data-title="Cà Phê Sữa Đá Phin Chậm · 38.000₫">
+          <img src="../images/menu-1.jpg" alt="Cà phê sữa đá" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Cà Phê Sữa Đá Phin Chậm</span><span class="item-desc">Hạt Đắk Nông pha phin nhôm truyền thống</span></div>
+          <span class="item-price">38.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="coffee" data-img="../images/menu-2.jpg" data-title="Bạc Xỉu Muối Biển · 45.000₫">
+          <img src="../images/menu-2.jpg" alt="Bạc xỉu kem muối" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Bạc Xỉu Muối Biển</span><span class="item-desc">Sữa tươi ấm đánh bọt mịn, lớp kem muối nhẹ</span></div>
+          <span class="item-price">45.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="coffee" data-img="../images/menu-3.jpg" data-title="Americano Đá Cầu Đất · 45.000₫">
+          <img src="../images/menu-3.jpg" alt="Americano đá" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Americano Đá Cầu Đất</span><span class="item-desc">Espresso đôi pha loãng, hậu vị ngọt thanh</span></div>
+          <span class="item-price">45.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="tea" data-img="../images/menu-4.jpg" data-title="Trà Chanh Vàng Mật Ong · 48.000₫">
+          <img src="../images/menu-4.jpg" alt="Trà chanh vàng mật ong" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Trà Chanh Vàng Mật Ong</span><span class="item-desc">Trà xanh ủ lạnh, lát chanh vàng tươi và mật ong</span></div>
+          <span class="item-price">48.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="tea" data-img="../images/menu-5.jpg" data-title="Matcha Sữa Yến Mạch · 55.000₫">
+          <img src="../images/menu-5.jpg" alt="Matcha sữa yến mạch" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Matcha Sữa Yến Mạch</span><span class="item-desc">Bột trà xanh đánh tay, hợp người kiêng sữa bò</span></div>
+          <span class="item-price">55.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="bakery" data-img="../images/menu-6.jpg" data-title="Croissant Bơ Lạt Nướng Nóng · 42.000₫">
+          <img src="../images/menu-6.jpg" alt="Bánh sừng bò bơ lạt" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Croissant Bơ Lạt Nướng Nóng</span><span class="item-desc">Ra lò lúc 06:30 &amp; 14:00, kèm mứt dâu Đà Lạt</span></div>
+          <span class="item-price">42.000₫</span>
+        </div>
+        <div class="ledger-row" data-cat="coffee" data-img="../images/bean-4.jpg" data-title="Cold Brew Cam Sả 18 Giờ · 65.000₫">
+          <img src="../images/bean-4.jpg" alt="Cold brew cam sả" class="row-thumb" />
+          <div class="row-info"><span class="item-name">Cold Brew Cam Sả 18 Giờ</span><span class="item-desc">Ủ lạnh trong nước khoáng 18 tiếng, thanh mát</span></div>
+          <span class="item-price">65.000₫</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Seating Spaces -->
+    <section id="spaces" class="spaces-band">
+      <div class="section-head reveal">
+        <h2>Ba khu vực ngồi trong ngày</h2>
+        <p>Chọn trước góc ngồi quen thuộc cho cuộc hẹn sáng hay buổi làm việc chiều.</p>
+      </div>
+      <div class="spaces-grid">
+        <article class="space-col reveal">
+          <img src="../images/space-1.jpg" alt="Hiên nắng tầng trệt ngoài trời" class="space-photo" />
+          <span class="space-tag">TẦNG TRỆT · HIÊN NẮNG</span>
+          <h3>Góc Trò Chuyện &amp; Đọc Báo</h3>
+          <p>Ghế thấp thoáng gió trời dưới tán cây, nhạc nhẹ cho buổi sáng gặp bạn bè.</p>
+        </article>
+        <article class="space-col reveal">
+          <img src="../images/space-2.jpg" alt="Bàn gỗ dài khu làm việc yên tĩnh" class="space-photo" />
+          <span class="space-tag">TẦNG LỬNG · BÀN DÀI</span>
+          <h3>Khu Làm Việc Tập Trung</h3>
+          <p>Bàn gỗ cao chuẩn, đèn bàn ánh sáng ấm và ổ cắm dưới mỗi ghế ngồi.</p>
+        </article>
+        <article class="space-col reveal">
+          <img src="../images/space-3.jpg" alt="Ghế đơn cạnh cửa sổ ngắm phố" class="space-photo" />
+          <span class="space-tag">BAN CÔNG · CỬA SỔ</span>
+          <h3>Ghế Đơn Nhìn Ra Ngõ</h3>
+          <p>Dành cho chiều tan làm ghé qua uống ly trà mát, đọc sách hoặc ghi sổ tay.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Brew Calculator -->
+    <section id="calculator" class="calc-section">
+      <div class="calc-left reveal">
+        <h2>Tự pha ngon tại nhà</h2>
+        <p>Kéo thanh chọn lượng cà phê để biết ngay lượng nước, nhiệt độ và thời gian pha chuẩn.</p>
+        <div class="calc-controls">
+          <label class="field">
+            <span>Lượng cà phê (gram): <strong id="dose-val">15g</strong></span>
+            <input type="range" id="dose-range" min="10" max="40" step="1" value="15" />
+          </label>
+          <div class="method-switch" role="group" aria-label="Phương pháp pha">
+            <button type="button" class="method-btn is-active" data-method="v60">Giấy Lọc (1:16)</button>
+            <button type="button" class="method-btn" data-method="phin">Phin Nhôm (1:6)</button>
+            <button type="button" class="method-btn" data-method="cold">Ủ Lạnh (1:10)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-readout reveal" aria-live="polite">
+        <div class="readout-item"><span class="readout-label">Tổng lượng nước</span><span class="readout-value" id="out-water">240 ml</span></div>
+        <div class="readout-item"><span class="readout-label">Nhiệt độ nước</span><span class="readout-value" id="out-temp">92 °C</span></div>
+        <div class="readout-item"><span class="readout-label">Cỡ xay</span><span class="readout-value" id="out-grind">Trung bình mịn</span></div>
+        <div class="readout-item"><span class="readout-label">Thời gian chờ</span><span class="readout-value" id="out-time">02:45</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>SÁNG ĐẦU NGÕ · 42 PHAN KẾ BÍNH, QUẬN 1</span>
+    <span>MỞ CỬA 06:30 – 21:30 · MANG BÌNH CÁ NHÂN GIẢM 5.000₫</span>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
