@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MẠCH &amp; KÍNH — Cửa Hàng Điện Thoại Mới, Laptop &amp; Phụ Kiện Công Nghệ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Floating Glass Pill Navigation -->
+  <header class="glass-nav-wrap">
+    <div class="glass-nav">
+      <a href="#top" class="brand-mark">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>MẠCH &amp; KÍNH</span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#phones">ĐIỆN THOẠI (6)</a>
+        <a href="#laptops">LAPTOP (4)</a>
+        <a href="#accessories">PHỤ KIỆN (6)</a>
+        <a href="#ecosystem">COMBO</a>
+      </nav>
+      <a href="#ecosystem" class="nav-bag-pill">GIỎ COMBO (<span id="bag-count">0</span>)</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Dark Atmospheric Tech-Artistic Hero with Live Optical Node Canvas -->
+    <section class="museum-hero" id="hero-section">
+      <canvas id="tech-mesh" class="tech-mesh-canvas" aria-hidden="true"></canvas>
+      <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
+      <div class="ambient-orb orb-violet" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy reveal-up">
+          <span class="mono-kicker">TRIỂN LÃM PHẦN CỨNG 2026 · CHÍNH HÃNG · GIAO NHANH 2 GIỜ</span>
+          <h1>
+            Công nghệ tinh xảo,<br />
+            <em>chạm nhẹ</em> vào nhịp sống.
+          </h1>
+          <p class="hero-lead">
+            Tuyển chọn 6 mẫu điện thoại flagship mới nhất, 4 dòng laptop sáng tạo và 6 phụ kiện chuẩn xác — đồng bộ trọn vẹn trên một hệ sinh thái gọn gàng.
+          </p>
+          <div class="hero-actions">
+            <a href="#phones" class="btn-action-blue">Khám phá 6 điện thoại mới →</a>
+            <a href="#laptops" class="btn-outline-light">Xem 4 dòng Laptop</a>
+          </div>
+
+          <div class="hero-telemetry">
+            <div>
+              <span>BẢO HÀNH</span>
+              <strong>24 THÁNG 1 ĐỔI 1</strong>
+            </div>
+            <div>
+              <span>THU CŨ ĐỔI MỚI</span>
+              <strong>TRỢ GIÁ TỚI 9 TRIỆU</strong>
+            </div>
+            <div>
+              <span>COMBO HỆ SINH THÁI</span>
+              <strong>GIẢM THÊM 5% TRỌN BỘ</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage-card reveal-up" id="hero-stage-card">
+          <div class="scan-line" aria-hidden="true"></div>
+          <img src="../images/hero-stage.jpg" alt="Điện thoại flagship titan và laptop nhôm nguyên khối" id="hero-stage-img" />
+          <div class="stage-caption">
+            <span>TIÊU ĐIỂM TUẦN NÀY</span>
+            <strong>BỘ ĐÔI TITANIUM &amp; ULTRABOOK M3</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic Telemetry Marquee Strip -->
+    <div class="telemetry-ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>A18 PRO 3NM · SNAPDRAGON 8 ELITE · LTPO OLED 120HZ · APPLE M3 · THUNDERBOLT 4 · SẠC NHANH GAN 65W · CHUẨN TỪ TÍNH QI2 · TITANIUM GRADE 5 ·&nbsp;</span>
+        <span>A18 PRO 3NM · SNAPDRAGON 8 ELITE · LTPO OLED 120HZ · APPLE M3 · THUNDERBOLT 4 · SẠC NHANH GAN 65W · CHUẨN TỪ TÍNH QI2 · TITANIUM GRADE 5 ·&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- 2. New Smartphones Showcase (6 Flagship Models) -->
+    <section id="phones" class="dark-gallery-section">
+      <div class="section-container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="mono-kicker accent-cyan">01 · ĐIỆN THOẠI MỚI RA MẮT</span>
+            <h2>Sáu mẫu điện thoại dẫn đầu năm nay</h2>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Lọc dòng điện thoại">
+            <button type="button" class="filter-btn is-active" data-filter="all">Tất cả (6)</button>
+            <button type="button" class="filter-btn" data-filter="camera">Chụp ảnh &amp; Quay 4K</button>
+            <button type="button" class="filter-btn" data-filter="work">Làm việc &amp; Bút</button>
+            <button type="button" class="filter-btn" data-filter="fold">Màn hình gập &amp; Pin bền</button>
+          </div>
+        </div>
+
+        <div class="phones-grid" id="phones-grid">
+          <article class="device-tile interactive-tilt reveal-up" data-cat="camera">
+            <div class="tile-media">
+              <img src="../images/hero-phone.jpg" alt="Dòng iPhone 16 Pro Max Titanium" />
+              <span class="tile-badge">MỚI · TITAN CẤP ĐỘ 5</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>iPhone 16 Pro Max</h3>
+                <strong class="mono-price">32.990.000₫</strong>
+              </div>
+              <p class="tile-specs">A18 Pro · 6.9" OLED 120Hz · Zoom 5x · 256GB</p>
+              <p class="tile-desc">Khung titan phay xước nhẹ tay, nút điều khiển camera vật lý và quay video ProRes Log.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="iPhone 16 Pro Max (256GB)" data-price="32990000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+
+          <article class="device-tile interactive-tilt reveal-up" data-cat="work">
+            <div class="tile-media">
+              <img src="../images/phone-2.jpg" alt="Samsung Galaxy S25 Ultra" />
+              <span class="tile-badge">BÚT S PEN TÍCH HỢP</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>Galaxy S25 Ultra</h3>
+                <strong class="mono-price">30.490.000₫</strong>
+              </div>
+              <p class="tile-specs">Snapdragon 8 Elite · Kính chống chói · 200MP · 256GB</p>
+              <p class="tile-desc">Màn hình phẳng chống phản chiếu ngoài trời nắng gắt, ghi chú nhanh bằng bút ngay trên màn hình khóa.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="Galaxy S25 Ultra (256GB)" data-price="30490000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+
+          <article class="device-tile interactive-tilt reveal-up" data-cat="camera">
+            <div class="tile-media">
+              <img src="../images/phone-3.jpg" alt="Google Pixel 9 Pro XL" />
+              <span class="tile-badge">MÀU ẢNH THUẦN TỰ NHIÊN</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>Pixel 9 Pro XL</h3>
+                <strong class="mono-price">26.890.000₫</strong>
+              </div>
+              <p class="tile-specs">Tensor G4 · Super Actua 3000 nits · 48MP · 256GB</p>
+              <p class="tile-desc">Xử lý ảnh chân dung và chụp đêm giữ đúng tông da thật, cập nhật hệ điều hành 7 năm.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="Pixel 9 Pro XL (256GB)" data-price="26890000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+
+          <article class="device-tile interactive-tilt reveal-up" data-cat="fold">
+            <div class="tile-media">
+              <img src="../images/phone-4.jpg" alt="Galaxy Z Fold6 Màn Hình Gập" />
+              <span class="tile-badge">MỎNG 5.6MM KHI MỞ</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>Galaxy Z Fold6</h3>
+                <strong class="mono-price">38.990.000₫</strong>
+              </div>
+              <p class="tile-specs">Màn trong 7.6" AMOLED · Chia 3 cửa sổ · 512GB</p>
+              <p class="tile-desc">Mở rộng thành máy tính bảng bỏ túi để đọc tài liệu PDF, duyệt bảng tính và họp video.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="Galaxy Z Fold6 (512GB)" data-price="38990000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+
+          <article class="device-tile interactive-tilt reveal-up" data-cat="camera">
+            <div class="tile-media">
+              <img src="../images/phone-5.jpg" alt="Xiaomi 15 Ultra cụm ống kính tròn" />
+              <span class="tile-badge">CẢM BIẾN 1 INCH · QUANG HỌC</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>Xiaomi 15 Ultra</h3>
+                <strong class="mono-price">29.990.000₫</strong>
+              </div>
+              <p class="tile-specs">Snapdragon 8 Elite · Tele 200MP · Sạc 90W · 512GB</p>
+              <p class="tile-desc">Cụm ống kính khẩu độ lớn cho ảnh đường phố sắc nét, sạc đầy 100% pin chỉ trong 32 phút.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="Xiaomi 15 Ultra (512GB)" data-price="29990000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+
+          <article class="device-tile interactive-tilt reveal-up" data-cat="fold">
+            <div class="tile-media">
+              <img src="../images/phone-6.jpg" alt="iPhone 16 Plus màu xanh ultramarine" />
+              <span class="tile-badge">PIN BỀN TRỌN HAI NGÀY</span>
+            </div>
+            <div class="tile-body">
+              <div class="tile-top">
+                <h3>iPhone 16 Plus</h3>
+                <strong class="mono-price">24.490.000₫</strong>
+              </div>
+              <p class="tile-specs">Chip A18 · Màn 6.7" Super Retina · Siêu nhẹ · 128GB</p>
+              <p class="tile-desc">Màn hình lớn xem phim và làm việc thoải mái nhưng trọng lượng nhẹ hơn dòng Pro, pin bền bỉ.</p>
+              <button type="button" class="select-item-btn" data-type="phone" data-name="iPhone 16 Plus (128GB)" data-price="24490000">
+                Chọn vào Combo +
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Light Museum Gallery Contrast: 4 Laptops Studio -->
+    <section id="laptops" class="light-studio-section">
+      <div class="section-container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="mono-kicker accent-blue">02 · LAPTOP MỎNG NHẸ &amp; ĐỒ HỌA</span>
+            <h2>Bốn dòng máy tính xách tay đồng bộ công việc</h2>
+          </div>
+          <p class="section-side-note">
+            Từ ultrabook siêu nhẹ dưới 1.1kg đến máy trạm OLED RTX cho dựng phim và kỹ thuật.
+          </p>
+        </div>
+
+        <div class="laptops-showcase">
+          <article class="laptop-row reveal-up">
+            <div class="laptop-visual">
+              <img src="../images/laptop-1.jpg" alt="MacBook Air M3 15 inch" />
+            </div>
+            <div class="laptop-info">
+              <span class="mono-tag">PIN 18 GIỜ · KHÔNG QUẠT ỒN</span>
+              <h3>MacBook Air M3 · 15 inch</h3>
+              <p>Vỏ nhôm tái chế nguyên khối mỏng 11.5mm, màn hình Liquid Retina 1 tỷ màu, sạc nhanh qua MagSafe hoặc Thunderbolt.</p>
+              <dl class="mini-spec-grid">
+                <div><dt>VI XỬ LÝ</dt><dd>Apple M3 8-Core</dd></div>
+                <div><dt>BỘ NHỚ</dt><dd>16GB RAM · 512GB SSD</dd></div>
+                <div><dt>TRỌNG LƯỢNG</dt><dd>1.51 kg</dd></div>
+              </dl>
+              <div class="laptop-buy-row">
+                <strong class="price-dark">34.490.000₫</strong>
+                <button type="button" class="select-item-btn light-btn" data-type="laptop" data-name="MacBook Air M3 15&quot; (16GB/512GB)" data-price="34490000">
+                  Thêm Laptop vào Combo +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="laptop-row row-reversed reveal-up">
+            <div class="laptop-visual">
+              <img src="../images/laptop-2.jpg" alt="Ultrabook 14 inch siêu nhẹ" />
+            </div>
+            <div class="laptop-info">
+              <span class="mono-tag">SIÊU NHẸ 1.1 KG · MÀN OLED 120HZ</span>
+              <h3>Zenbook 14 OLED · Ultrabook</h3>
+              <p>Phù hợp cho người hay di chuyển và họp quán cà phê: màn hình OLED chuẩn màu DCI-P3 100%, đầy đủ cổng USB-A, HDMI và Thunderbolt 4.</p>
+              <dl class="mini-spec-grid">
+                <div><dt>VI XỬ LÝ</dt><dd>Core Ultra 7 155H</dd></div>
+                <div><dt>BỘ NHỚ</dt><dd>16GB RAM · 1TB SSD</dd></div>
+                <div><dt>TRỌNG LƯỢNG</dt><dd>1.12 kg</dd></div>
+              </dl>
+              <div class="laptop-buy-row">
+                <strong class="price-dark">27.990.000₫</strong>
+                <button type="button" class="select-item-btn light-btn" data-type="laptop" data-name="Zenbook 14 OLED (16GB/1TB)" data-price="27990000">
+                  Thêm Laptop vào Combo +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="laptop-row reveal-up">
+            <div class="laptop-visual">
+              <img src="../images/laptop-3.jpg" alt="Laptop đồ họa Pro Creator 16 inch" />
+            </div>
+            <div class="laptop-info">
+              <span class="mono-tag">MÁY TRẠM SÁNG TẠO · RTX STUDIO</span>
+              <h3>ProBook Creator 16 · Studio OLED</h3>
+              <p>Thiết kế cho dựng phim 4K, kiến trúc 3D và thiết kế đồ họa: hai khe SSD NVMe tốc độ 7.000MB/s cùng khe thẻ SD UHS-II tốc độ cao.</p>
+              <dl class="mini-spec-grid">
+                <div><dt>ĐỒ HỌA</dt><dd>RTX 4070 Studio 8GB</dd></div>
+                <div><dt>BỘ NHỚ</dt><dd>32GB RAM · 1TB SSD</dd></div>
+                <div><dt>MÀN HÌNH</dt><dd>16" 3.2K OLED Calibrated</dd></div>
+              </dl>
+              <div class="laptop-buy-row">
+                <strong class="price-dark">45.990.000₫</strong>
+                <button type="button" class="select-item-btn light-btn" data-type="laptop" data-name="ProBook Creator 16 (32GB/1TB)" data-price="45990000">
+                  Thêm Laptop vào Combo +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="laptop-row row-reversed reveal-up">
+            <div class="laptop-visual">
+              <img src="../images/laptop-4.jpg" alt="ThinkPad X1 Carbon Gen 12 sợi carbon đen" />
+            </div>
+            <div class="laptop-info">
+              <span class="mono-tag">VỎ SỢI CARBON · BÀN PHÍM DOANH NHÂN</span>
+              <h3>ThinkPad X1 Carbon Gen 12</h3>
+              <p>Khung sợi carbon siêu bền đạt chuẩn quân đội, hành trình phím sâu gõ êm tay suốt 8 tiếng lập trình và soạn thảo văn bản.</p>
+              <dl class="mini-spec-grid">
+                <div><dt>VI XỬ LÝ</dt><dd>Core Ultra 7 vPro</dd></div>
+                <div><dt>BỘ NHỚ</dt><dd>32GB RAM · 1TB SSD</dd></div>
+                <div><dt>TRỌNG LƯỢNG</dt><dd>1.09 kg</dd></div>
+              </dl>
+              <div class="laptop-buy-row">
+                <strong class="price-dark">41.490.000₫</strong>
+                <button type="button" class="select-item-btn light-btn" data-type="laptop" data-name="ThinkPad X1 Carbon Gen 12 (32GB)" data-price="41490000">
+                  Thêm Laptop vào Combo +
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Phone Accessories Grid (6 Precision Items) -->
+    <section id="accessories" class="dark-gallery-section border-top-subtle">
+      <div class="section-container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="mono-kicker accent-violet">03 · PHỤ KIỆN ĐIỆN THOẠI &amp; LAPTOP CHÍNH HÃNG</span>
+            <h2>Sáu món phụ kiện gọn túi dùng mỗi ngày</h2>
+          </div>
+          <p class="section-side-note">Chuẩn sạc PD 3.0 &amp; Qi2 tương thích chéo cả điện thoại lẫn laptop USB-C.</p>
+        </div>
+
+        <div class="acc-grid">
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-1.jpg" alt="Tai nghe không dây chống ồn chủ động" />
+            </div>
+            <span class="mono-tag">ÂM THANH · CHỐNG ỒN 45DB</span>
+            <h3>Tai Nghe Studio Buds Pro</h3>
+            <p>Chuyển kết nối tức thì giữa điện thoại và laptop, hộp sạc hỗ trợ sạc không dây từ tính.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">4.490.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Tai nghe Studio Buds Pro" data-price="4490000">Thêm +</button>
+            </div>
+          </article>
+
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-2.jpg" alt="Củ sạc nhanh GaN 65W và cáp dù USB-C" />
+            </div>
+            <span class="mono-tag">NĂNG LƯỢNG · SẠC CHUNG LAPTOP</span>
+            <h3>Củ Sạc GaN 65W + Cáp Dù 2M</h3>
+            <p>Chỉ cần một củ sạc nhỏ bằng hộp diêm để sạc nhanh cùng lúc cho cả ultrabook và điện thoại.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">890.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Củ sạc GaN 65W + Cáp dù" data-price="890000">Thêm +</button>
+            </div>
+          </article>
+
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-3.jpg" alt="Pin dự phòng từ tính MagSafe siêu mỏng" />
+            </div>
+            <span class="mono-tag">TỪ TÍNH QI2 · 10.000MAH</span>
+            <h3>Pin Dự Phòng MagSafe Slim</h3>
+            <p>Hít chắc mặt lưng không che cụm camera, vỏ hợp kim tản nhiệt mát tay khi vừa đi vừa sạc.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">1.390.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Pin MagSafe Slim 10.000mAh" data-price="1390000">Thêm +</button>
+            </div>
+          </article>
+
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-4.jpg" alt="Ốp sợi Aramid và đế nhôm bàn làm việc" />
+            </div>
+            <span class="mono-tag">BẢO VỆ · SỢI ARAMID 0.9MM</span>
+            <h3>Ốp Sợi Aramid &amp; Đế Nhôm</h3>
+            <p>Vân sợi carbon mịn chống bám vân tay, tích hợp vòng nam châm lực hút mạnh cho đế dựng bàn.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">1.150.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Ốp Aramid &amp; Đế nhôm" data-price="1150000">Thêm +</button>
+            </div>
+          </article>
+
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-5.jpg" alt="Đế sạc không dây 3 trong 1 chuẩn Qi2" />
+            </div>
+            <span class="mono-tag">BÀN LÀM VIỆC · SẠC NHANH 15W</span>
+            <h3>Đế Sạc Không Dây 3-in-1 Qi2</h3>
+            <p>Sạc gọn cùng lúc điện thoại đứng góc nhìn video, tai nghe và đồng hồ chỉ với một sợi dây duy nhất.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">2.290.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Đế sạc 3-in-1 Qi2" data-price="2290000">Thêm +</button>
+            </div>
+          </article>
+
+          <article class="acc-card interactive-tilt reveal-up">
+            <div class="acc-photo">
+              <img src="../images/acc-6.jpg" alt="Hub USB-C 7 cổng vỏ nhôm CNC" />
+            </div>
+            <span class="mono-tag">MỞ RỘNG CỔNG · HDMI 4K 60HZ</span>
+            <h3>Hub USB-C 7-in-1 Nhôm CNC</h3>
+            <p>Cắm thẳng thẻ nhớ SD máy ảnh, màn hình 4K và sạc xuyên 100W cho cả laptop lẫn điện thoại.</p>
+            <div class="acc-foot">
+              <strong class="mono-price">1.050.000₫</strong>
+              <button type="button" class="select-item-btn" data-type="acc" data-name="Hub USB-C 7-in-1 CNC" data-price="1050000">Thêm +</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Ecosystem Builder & Quick Reservation -->
+    <section id="ecosystem" class="ecosystem-section">
+      <div class="ecosystem-box reveal-up">
+        <div class="eco-left">
+          <span class="mono-kicker accent-blue">04 · TRÌNH PHỐI COMBO HỆ SINH THÁI</span>
+          <h2>Ghép bộ thiết bị của bạn &amp; nhận ưu đãi giảm 5%</h2>
+          <p>
+            Khi chọn từ <strong>2 nhóm sản phẩm trở lên</strong> (ví dụ: 1 Điện thoại + 1 Laptop, hoặc 1 Điện thoại + Phụ kiện), hệ thống tự động giảm thêm 5% trên tổng đơn và tặng gói dán màn hình sapphire.
+          </p>
+
+          <div class="eco-presets">
+            <button type="button" class="preset-chip" data-preset="mobile-pro">Gợi ý 1: iPhone 16 Pro Max + Tai nghe + Đế Qi2</button>
+            <button type="button" class="preset-chip" data-preset="creator">Gợi ý 2: Galaxy S25 Ultra + MacBook Air M3 + Hub CNC</button>
+            <button type="button" class="preset-chip" data-preset="business">Gợi ý 3: Xiaomi 15 Ultra + ThinkPad X1 Carbon + Sạc GaN 65W</button>
+          </div>
+        </div>
+
+        <div class="eco-summary" aria-live="polite">
+          <div class="summary-head">
+            <span>CẤU HÌNH ĐANG CHỌN</span>
+            <button type="button" id="clear-combo" class="clear-btn">Làm mới</button>
+          </div>
+
+          <ul class="combo-list" id="combo-list">
+            <li class="empty-msg">Chưa chọn sản phẩm nào. Hãy bấm nút “Chọn” ở các mục bên trên hoặc dùng gợi ý nhanh bên cạnh.</li>
+          </ul>
+
+          <div class="summary-totals">
+            <div><span>Tạm tính</span><strong id="sub-total">0₫</strong></div>
+            <div><span>Ưu đãi hệ sinh thái (-5% khi đủ 2 nhóm)</span><strong id="discount-val" class="accent-cyan">0₫</strong></div>
+            <div class="final-row"><span>Thành tiền</span><strong id="final-total">0₫</strong></div>
+          </div>
+
+          <button type="button" id="reserve-combo-btn" class="btn-action-blue full-btn">Đặt giữ bộ thiết bị &amp; nhận mã ưu tiên →</button>
+          <p class="reserve-status" id="reserve-status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tech-footer">
+    <div class="footer-grid">
+      <div>
+        <strong class="footer-brand">MẠCH &amp; KÍNH</strong>
+        <p>Showroom trải nghiệm Điện thoại · Laptop · Phụ kiện chính hãng · 88 Nguyễn Huệ, Quận 1, TP. HCM</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>DANH MỤC</h4>
+          <a href="#phones">ĐIỆN THOẠI MỚI (6)</a>
+          <a href="#laptops">LAPTOP SÁNG TẠO (4)</a>
+          <a href="#accessories">PHỤ KIỆN SẠC &amp; ÂM THANH (6)</a>
+        </div>
+        <div>
+          <h4>DỊCH VỤ</h4>
+          <span>GIAO NHANH 2 GIỜ NỘI THÀNH</span>
+          <span>THU CŨ ĐỔI MỚI TẠI CHỖ</span>
+          <span>BẢO HÀNH 1 ĐỔI 1 · 24 THÁNG</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>MẠCH &amp; KÍNH TECH GALLERY · 2026</span>
+      <span>16 SẢN PHẨM CHÍNH HÃNG · HIỆU ỨNG TƯƠNG TÁC CÔNG NGHỆ</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
